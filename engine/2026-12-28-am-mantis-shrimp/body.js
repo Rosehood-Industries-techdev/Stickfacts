@@ -16,7 +16,7 @@ function eyecol(x,y,n,col){ let g=""; for(let i=0;i<n;i++) g+=`<rect x="${x-n*22
 window.render=function(t){
   const sea="#0b4f6c";
   const shots=[
-  beat(0,"none",(t)=>{ const pp=WF(0,"powerful"), k=clamp((t-pp)*6); return {m:water(t,sea)+mantis(640,1150,1.05,t,{punch:k})+bubble(230,1220,120,t,k),scr:ov(t,0,"powerful",1500,"POW!",150,Y)+flash(t,pp)}; },{z:1.12}),
+  beat(0,"none",(t)=>{ const pp=WF(0,"powerful"), k=Math.max(clamp((t-pp)*6), t<.5?Math.abs(Math.sin(t*9)):0); return {m:water(t,sea)+mantis(640,1150,1.05,t,{punch:k})+bubble(230,1220,120,t,k),scr:ov(t,0,"powerful",1500,"POW!",150,Y)+flash(t,pp)}; },{z:1.12}),
   beat(1,"none",(t)=>{ const e=WF(1,"eighty"); return {m:water(t,sea)+mantis(640,1150,1,t,{punch:clamp((t-e)*6)}),scr:numSlam(t,1)+ovc(t,1,"eighty",430,"~80 KM/H",90,INK,Y)+ov(t,1,"blink",560,"FASTER THAN A BLINK",76,"#fff")}; }),
   beat(2,"none",(t)=>{ const bo=WF(2,"boil"), fl=WF(2,"flash"); return {m:water(t,sea)+mantis(680,1150,1,t,{punch:1})+bubble(260,1220,140,t,clamp((t-bo)*1.5)),scr:numSlam(t,2)+ov(t,2,"boil",430,"THE WATER 'BOILS'",86,"#fff")+ovc(t,2,"flash",560,"FLASH + SECOND HIT",66,INK,Y)+flash(t,fl)}; }),
   beat(3,"indoor",(t)=>{ const aq=WF(3,"aquarium"); return {m:glass(380,1120,1,t>aq+.3)+mantis(800,1150,.75,t,{punch:clamp((t-aq)*5)}),scr:numSlam(t,3)+ov(t,3,"aquarium",430,"CRACKS GLASS!",110,RED)+ovc(t,3,"plastic",560,"KEPT IN PLASTIC TANKS",62,INK,Y)}; }),

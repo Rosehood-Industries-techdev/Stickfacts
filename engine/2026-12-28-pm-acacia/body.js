@@ -8,7 +8,7 @@ function gas(t,x0,x1,y,k){ let g=""; for(let i=0;i<8;i++){ const p=((t*.4+i*.125
 function wind(x,y,t){ return [0,1,2].map(i=>`<path d="M${x+((t*200+i*120)%300)} ${y+i*50} l120 0 m-20 -14 l20 14 l-20 14" fill="none" stroke="#74c0fc" stroke-width="7" stroke-linecap="round"/>`).join(""); }
 window.render=function(t){
   const shots=[
-  beat(0,"savanna",(t)=>({m:acacia(300,FL7,1,t,false)+acacia(800,FL7,.9,t,false)+gas(t,350,760,980,1)+shock(560,t,"sceptic",{s:.9}),scr:ov(t,0,"warn",1500,"TREES TALK?!",120,PUR)}),{z:1.15}),
+  beat(0,"savanna",(t)=>({m:acacia(300,FL7,1,t,false)+acacia(800,FL7,.9,t,false)+gas(t,350,760,980,1)+shock(560,t,"sceptic",{s:.9}),scr:ov0(t,0,"warn",1500,"TREES TALK?!",120,PUR)}),{z:1.15}),
   beat(1,"savanna",(t)=>{ const tn=WF(1,"tannins"); return {m:acacia(380,FL7,1.1,t,t>tn)+giraffe(780,FL7,1,t,true),scr:ov(t,1,"giraffe",430,"CHOMP!",110,INK)+ovc(t,1,"tannins",560,"BITTER TANNINS",76,"#fff",BROWN6)}; }),
   beat(2,"savanna",(t)=>{ const et=WF(2,"ethylene"); return {m:acacia(250,FL7,.9,t,true)+acacia(850,FL7,.8,t,false)+gas(t,300,820,900,clamp((t-et)*.8+.2))+wind(380,1180,t),scr:ov(t,2,"ethylene",430,"A WARNING GAS",96,PUR)+ovc(t,2,"wind",560,"ETHYLENE ON THE WIND",64,INK,Y)}; }),
   beat(3,"savanna",(t)=>{ const bt=WF(3,"bitter"); return {m:acacia(250,FL7,.9,t,true)+acacia(800,FL7,.9,t,t>bt)+giraffe(560,FL7,.7,t,false),scr:ov(t,3,"bitter",430,"BITTER TOO!",110,RED)+ov(t,3,"before",560,"BEFORE THE GIRAFFE ARRIVES",64,INK)}; }),

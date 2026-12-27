@@ -43,6 +43,7 @@ The channel owner asked for this: **make 3 new Shorts every day (early morning, 
   2. Frame 0 shows the fact's payoff picture, not a set-up (the black blade and the birds, not white blades; the diver at the bottom, not the boat on top).
   3. Main character big and close in the first shot (at least a third of the frame height), with motion from frame 0.
   4. Voice and a sound effect start at 0.0 s; no silent lead-in.
+  5. (2026-12-27, after the second stall: 59.1% swiped away) Action-first opener, automatic via `window.HIT0` in _t/kit.js: camera slam-in + speed-line burst + hook slam in the first 0.75 s, and an "impact" boom at 0.0 s (autocues.py). In beat 0 use `ov0(...)` instead of `ov(...)` so the big payoff text is already on screen in frame 0, and make the main subject already DOING its weird thing in the first half second (e.g. the mantis claw firing).
 - **Viral-channel rules (YouTube API scan 2026-12-24, research/yt_scan.json: 216 top animated fact/stick Shorts)**. The big ones (Hoodie Guy 2.5M subs in 19 months, Health Manager 764K, FactPaw 580K, FactoHolic 24M) share:
   1. One subject, 3-5 escalating weird facts in one Short (not one fact), the weirdest last. E.g. "Platypuses are weird...": venom, glows under UV, no stomach, lays eggs.
   2. An emotional angle in the title: weird / disturbing / depressing / sad / "is an alien". Title formula: "[Animal] Are Disturbing...", "Why [Animal] Is Weird...", "Animals With Depressing Love Lives", "What Really Happens When You...". No #shorts clutter in the visible title.

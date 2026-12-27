@@ -2,7 +2,7 @@
 a ding on numbers, sparkle on "follow". Extra cues: cues_extra.json [[t,"sfx"],...]. Writes cues.json.
 Run from the video folder: python3 ../tools/autocues.py"""
 import json, os, re
-T = json.load(open("timing.json")); c = [[0.05, "pop"]]; last = -9
+T = json.load(open("timing.json")); c = [[0.0, "impact"]]; last = -9
 for i, s in enumerate(T["segs"]):
     if i: c.append([max(0, s["start"] - .14), "whoosh"])
     for w in s["words"]:

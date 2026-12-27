@@ -30,6 +30,7 @@ function run7(t,shots,hookSvg,hookEnd){
   let i=0; shots.forEach((s,j)=>{ if(t>=s.t) i=j; }); const s=shots[i], next=shots[i+1];
   const cam=cam6(t,s.cam); const lt=t-s.t;
   const pk=1+.035*(1-ease(prog(t,s.t,s.t+.22))); cam.z*=pk;
+  const h0=window.HIT0&&t<.75?1-clamp(t/.75):0; if(h0){ cam.z*=1+.32*h0*h0; cam.r=(cam.r||0)+5*h0*Math.sin(t*46); }
   const wIn=(s.tr==="cut"||i===0)?0:1-clamp(lt/.16), wOut=next&&next.tr!=="cut"?clamp((t-(next.t-.12))/.12):0, wk=Math.max(wIn,wOut);
   const dx=wOut>0?-wOut*260:wIn*260;
   const d=s.draw(t,lt,cam)||{};
@@ -37,7 +38,8 @@ function run7(t,shots,hookSvg,hookEnd){
   let w=`<g filter="url(#ink)">`+world7(t,cam,s.kind,s.dof)+layer6(cam,1,d.m||"")+(d.fg?layer6(cam,1.6,d.fg,7):"")+`</g>`;
   if(s.grade) w+=grade6(s.grade[0],s.grade[1]); w+=vignette6(.75)+(d.scr||"");
   g+=wk>.02?`<g transform="translate(${dx} 0)" filter="url(#whip)" opacity="${1-wk*.25}">${w}</g>`:w;
-  if(hookSvg) g+=pop5(540,330,1-ease(prog(t,hookEnd-.3,hookEnd)),hookSvg);
+  if(h0){ let L=""; for(let k=0;k<22;k++){ const a=k*2*Math.PI/22+.13, r0=330+40*Math.sin(k*7), r1=r0+150+50*(k%3); L+=`<path d="M${540+Math.cos(a)*r0} ${1000+Math.sin(a)*r0} L${540+Math.cos(a)*r1} ${1000+Math.sin(a)*r1}" stroke="${k%2?INK:Y}" stroke-width="${10+k%3*5}" stroke-linecap="round"/>`; } g+=`<g opacity="${Math.min(1,h0*1.6)}">${L}</g>`; }
+  if(hookSvg){ const hs=window.HIT0?1+.08*(1-eio6(clamp(t/.2))):1; g+=hs>1?`<g transform="translate(540 330) scale(${hs}) translate(-540 -330)">${pop5(540,330,1,hookSvg)}</g>`:pop5(540,330,1-ease(prog(t,hookEnd-.3,hookEnd)),hookSvg); }
   g+=brand5()+caps5(t,1720)+progress5(t);
   return g; }
 function hook7(a,b,colB){ const fa=Math.min(96,960*96/tw(a,96)), fb=Math.min(112,980*112/tw(b,112)); return ink(540,300,a,fa,INK,{stroke:true})+ink(540,300+fa*.3+fb*.95,b,fb,colB||RED,{stroke:true,ul:INK}); }

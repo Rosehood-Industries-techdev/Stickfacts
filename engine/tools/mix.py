@@ -85,6 +85,9 @@ def sfx(kind):
         x = t_(.05); k = rng.standard_normal(len(x)) * np.exp(-x*90) * .5
         y = t_(.8); bell = (np.sin(2*np.pi*2093*y) + .6*np.sin(2*np.pi*2637*y)) * np.exp(-y*6) * .6
         out = np.zeros(int(SR*.9)); out[:len(x)] += k; out[int(SR*.07):int(SR*.07)+len(y)] += bell; return out
+    if kind == "impact":     # opening hit: deep boom + crack
+        x = t_(.6); boom = np.sin(2*np.pi*(45+120*np.exp(-x*18))*x) * np.exp(-x*7) * 2.2
+        c = rng.standard_normal(len(x)) * np.exp(-x*60) * 1.4; return boom + c
     if kind == "thud":
         x = t_(.3); return np.sin(2*np.pi*(40+80*np.exp(-x*20))*x) * np.exp(-x*14) * 1.3
     if kind == "scribble":   # pencil scratch

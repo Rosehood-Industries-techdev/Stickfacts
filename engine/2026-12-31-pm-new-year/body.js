@@ -6,7 +6,7 @@ function fireworks(t,t0,x,y,c){ if(t<t0) return ""; const p=((t-t0)*.7)%1; let g
 window.render=function(t){
   const night=`<rect x="-400" y="-400" width="1880" height="2720" fill="#1b2b5e"/><rect x="-400" y="${FL7}" width="1880" height="900" fill="#2b3f7a"/><path d="M-400 ${FL7} L1480 ${FL7}" ${P5} stroke="#0b1026"/>`;
   const shots=[
-  beat(0,"none",(t)=>({m:night+fireworks(t,0,250,880,Y)+fireworks(t,.4,830,820,"#ff8787")+fireworks(t,.8,540,760,"#74c0fc")+who(540,t,"narrator","up",{e:"happy",m:"grin"}),scr:ov(t,0,"twenty",1500,"26 HOURS!",130,Y)}),{z:1.12}),
+  beat(0,"none",(t)=>({m:night+fireworks(t,0,250,880,Y)+fireworks(t,.4,830,820,"#ff8787")+fireworks(t,.8,540,760,"#74c0fc")+who(540,t,"narrator","up",{e:"happy",m:"grin"}),scr:ov0(t,0,"twenty",1500,"26 HOURS!",130,Y)}),{z:1.12}),
   beat(1,"none",(t)=>({m:night+globe(540,1240,1.05,t,.1)+pin(730,1110,1.2,"FIRST!",GRN,clamp((t-WF(1,"first"))*3))+fireworks(t,WF(1,"midnight"),760,900,Y),scr:ov(t,1,"kiribati",430,"KIRIBATI (LINE ISLANDS)",72,"#fff")+ovc(t,1,"first",560,"FIRST TO MIDNIGHT",68,INK,Y)})),
   beat(2,"none",(t)=>({m:night+globe(540,1240,1.05,t,.85)+pin(360,1120,1.2,"LAST(ISH)",RED,clamp((t-WF(2,"last"))*3)),scr:ov(t,2,"samoa",430,"AMERICAN SAMOA",86,"#fff")+ovc(t,2,"day",560,"ABOUT A DAY LATER",66,INK,Y)})),
   beat(3,"none",(t)=>({m:night+water(t,"#0b2545")+g5(540,1150,1.4,0,`<ellipse rx="160" ry="40" fill="#e9d8a6" ${P5}/><path d="M-40 -30 L-40 -110 M-40 -110 Q0 -130 30 -100" fill="none" ${P5}/>`)+(t>WF(3,"last")?pin(540,1080,1.2,"LAST!",RED,1):""),scr:ov(t,3,"baker",430,"BAKER ISLAND",96,"#fff")+ovc(t,3,"uninhabited",560,"NOBODY LIVES THERE",66,INK,Y)})),

@@ -10,7 +10,7 @@ function thermo(x,y,s,k){ return g5(x,y,s,0,`<rect x="-30" y="-220" width="60" h
 window.render=function(t){
   const space=(t)=>`<rect x="-400" y="-400" width="1880" height="2720" fill="#0b1026"/>`+[...Array(40)].map((_,i)=>`<circle cx="${(i*197)%1080}" cy="${(i*311)%1900}" r="${2+i%3}" fill="#fff" opacity="${.4+.4*Math.sin(t*2+i)}"/>`).join("");
   const shots=[
-  beat(0,"none",(t)=>({m:space(t)+tardi(540,1100,1.4,t,{helmet:true}),scr:ov(t,0,"survived",1500,"SURVIVED SPACE?!",110,Y)}),{z:1.12}),
+  beat(0,"none",(t)=>({m:space(t)+tardi(540,1100,1.4,t,{helmet:true}),scr:ov0(t,0,"survived",1500,"SURVIVED SPACE?!",110,Y)}),{z:1.12}),
   beat(1,"paper",(t)=>({m:tardi(540,1020,1.2,t)+(t>WF(1,"half")?ruler(540,1300,1.1):""),scr:numSlam(t,1)+ov(t,1,"water",430,"'WATER BEARS'",96,INK)+ovc(t,1,"half",560,"~0.5 MM LONG",76,INK,Y)})),
   beat(2,"none",(t)=>({m:space(t)+g5(780,820,1,20,`<rect x="-120" y="-60" width="240" height="120" rx="20" fill="#adb5bd" ${P5}/><rect x="-260" y="-25" width="120" height="50" fill="#4dabf7" ${P5}/><rect x="140" y="-25" width="120" height="50" fill="#4dabf7" ${P5}/>`)+tardi(380,1150,.9,t,{helmet:true}),scr:numSlam(t,2)+ov(t,2,"space",430,"2007: OUT IN SPACE",86,"#fff")+ovc(t,2,"ten",560,"10 DAYS · MANY SURVIVED",58,INK,Y)})),
   beat(3,"savanna",(t)=>{ const tn=WF(3,"tun"), wt=WF(3,"water"); const k=t<tn?0:t<wt?1:0; return {m:tardi(540,1100,1.3,t,{tun:k})+(t>wt?`<path d="M300 1250 Q540 1220 780 1250" stroke="#4dabf7" stroke-width="14" fill="none"/>`:""),scr:numSlam(t,3)+ov(t,3,"dry",430,"DRIES OUT...",96,INK)+ovc(t,3,"tun",560,"A 'TUN'",80,INK,Y)+ov(t,3,"life",690,"ADD WATER: ALIVE!",80,GRN)}; }),
