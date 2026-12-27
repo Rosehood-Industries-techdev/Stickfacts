@@ -1,0 +1,21 @@
+// January & Janus — SHADED STYLE (2027-01-01)
+const XD=`<radialGradient id="stone" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#f8f9fa"/><stop offset=".6" stop-color="#ced4da"/><stop offset="1" stop-color="#868e96"/></radialGradient>`;
+function janus(x,y,s,t,o){ o=o||{}; const lk=o.look||0; let g=`<rect x="-150" y="230" width="300" height="200" rx="14" fill="url(#stone)" stroke="${OL}" stroke-width="9"/><rect x="-180" y="410" width="360" height="50" rx="10" fill="url(#stone)" stroke="${OL}" stroke-width="9"/>`;
+  g+=`<path d="M-60 140 L-70 240 L70 240 L60 140Z" fill="url(#stone)" stroke="${OL}" stroke-width="8"/><ellipse cx="0" cy="0" rx="200" ry="175" fill="url(#stone)" stroke="${OL}" stroke-width="10"/>`;
+  g+=`<path d="M0 -170 L0 170" stroke="${OL}" stroke-width="6" opacity=".5"/>`;
+  const face=(sd,glow)=>`<g transform="scale(${sd} 1)"><path d="M190 -20 L240 10 L195 40" fill="url(#stone)" stroke="${OL}" stroke-width="8"/><circle cx="120" cy="-40" r="${16}" fill="${OL}"/><circle cx="124" cy="-44" r="5" fill="#fff"/><path d="M90 -80 L150 -70" stroke="${OL}" stroke-width="8" stroke-linecap="round"/><path d="M100 80 Q140 95 170 70" stroke="${OL}" stroke-width="8" fill="none"/><path d="M40 90 Q30 160 90 170 Q60 130 70 100Z" fill="#adb5bd" stroke="${OL}" stroke-width="6"/>${glow?`<circle cx="120" cy="-40" r="40" fill="${glow}" opacity=".35"/>`:""}</g>`;
+  g+=face(-1,lk<0?"#d0bfff":"")+face(1,lk>0?"#ffd43b":"");
+  g+=`<path d="M-160 -110 Q0 -230 160 -110" fill="none" stroke="#40c057" stroke-width="22" stroke-linecap="round"/>`+[-120,-60,0,60,120].map(a=>`<ellipse cx="${a}" cy="${-150-Math.cos(a/100)*20}" rx="26" ry="14" fill="#69db7c" stroke="${OL}" stroke-width="5" transform="rotate(${a/3} ${a} -150)"/>`).join("")+`<ellipse cx="-70" cy="-90" rx="60" ry="26" fill="#fff" opacity=".5"/>`;
+  return tr(x,y,s,0,g); }
+function gate(x,y,s,t,open){ return tr(x,y,s,0,`<rect x="-260" y="-420" width="80" height="560" fill="url(#stone)" stroke="${OL}" stroke-width="9"/><rect x="180" y="-420" width="80" height="560" fill="url(#stone)" stroke="${OL}" stroke-width="9"/><path d="M-280 -420 Q0 -560 280 -420 L280 -380 Q0 -510 -280 -380Z" fill="url(#stone)" stroke="${OL}" stroke-width="9"/><g transform="translate(-180 0) scale(${1-open*.8} 1)"><rect x="0" y="-380" width="180" height="520" fill="#a6590f" stroke="${OL}" stroke-width="8"/></g><g transform="translate(180 0) scale(${-(1-open*.8)} 1)"><rect x="0" y="-380" width="180" height="520" fill="#a6590f" stroke="${OL}" stroke-width="8"/></g>`); }
+function cal(x,y,s,lab,col,k){ return pop5(x,y,k,tr(x,y,s,0,`<rect x="-140" y="-150" width="280" height="300" rx="20" fill="#fff" stroke="${OL}" stroke-width="9"/><rect x="-140" y="-150" width="280" height="90" rx="20" fill="${col}" stroke="${OL}" stroke-width="9"/><text y="-88" text-anchor="middle" font-family="Marker" font-size="50" fill="#fff">${lab}</text><text y="90" text-anchor="middle" font-family="Marker" font-size="150" fill="${OL}">1</text>`)); }
+window.render=function(t){
+  const beats=[
+  sbeat(0,(t)=>({w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,1000,1.2,t,{look:Math.sin(t*3)>0?1:-1}),top:sov0(t,1500,"TWO FACES!",130,"#ffd43b")}),{z:1.02}),
+  sbeat(1,(t)=>{ const d=WF(1,"doors"); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+gate(540,1350,1,t,clamp((t-d)/1.2))+janus(540,880,.6,t),top:sov(t,1,"roman",560,"ROMAN GOD OF",100,"#fff")+sov(t,1,"beginnings",1500,"BEGINNINGS + DOORS",96,"#ffd43b")}; }),
+  sbeat(2,(t)=>{ const f=WF(2,"forward"); const lk=t<f?-1:1; return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,1000,1.1,t,{look:lk})+big(200,1500,"PAST",80,"#d0bfff",vis(t,WF(2,"past")))+big(880,1500,"FUTURE",80,"#ffd43b",vis(t,f)),top:sov(t,2,"back",560,"BACK + FORWARD",110,"#fff")}; }),
+  sbeat(3,(t)=>{ const m=WF(3,"month"); return {w:room(t)+cal(540,1000,1.2,"JANUARY","#fa5252",vis(t,m))+janus(250,1250,.4,t,{look:Math.sin(t*4)>0?1:-1})+narr(860,t,"point",{s:.85}),top:sov(t,3,"first",560,"THE FIRST MONTH",110,"#fff")+sov(t,3,"same",1500,"BACK + FORWARD AT ONCE",84,"#ffd43b")}; }),
+  sbeat(4,(t)=>({w:meadow(t)+janus(540,820,.35,t,{look:1})+narr(300,t,"point")+scep(780,t,"think"),top:sov(t,4,"leaving",420,"WHAT ARE YOU LEAVING BEHIND?",72,"#ffd43b")+sfollow(t,4)})),
+  ];
+  srun(t,beats,["JANUARY IS NAMED","AFTER TWO FACES","#ffd43b"],XD);
+};

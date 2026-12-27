@@ -1,0 +1,16 @@
+// Weird Animal Fact #8: hummingbird — SHADED STYLE, map-trip opener (2027-01-01)
+function bpm(x,y,t,k){ let d=""; for(let i=0;i<=60;i++){ const xx=x-300+i*10, ph=(i+Math.floor(t*30))%15; d+=(i?"L":"M")+xx+" "+(y+(ph===5?-90:ph===6?70:ph===7?-30:0)); } return `<g opacity="${k}"><path d="${d}" fill="none" stroke="${OL}" stroke-width="18" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#ff6b6b" stroke-width="9" stroke-linejoin="round"/></g>`; }
+function moon(x,y,s){ return tr(x,y,s,0,`<circle r="90" fill="#fff9db" stroke="${OL}" stroke-width="7"/><circle cx="40" cy="-20" r="80" fill="#2b2f6b"/>`); }
+function zz(t,x,y){ let g=""; for(let i=0;i<3;i++){ const p=(t*.5+i/3)%1; g+=`<text x="${x+p*120}" y="${y-p*200}" font-family="Marker" font-size="${50+p*30}" fill="#fff" stroke="${OL}" stroke-width="6" paint-order="stroke" opacity="${1-p}">Z</text>`; } return g; }
+function nightMeadow(t){ return `<rect x="-300" y="-300" width="1680" height="2600" fill="#1b1f4a"/>`+[...Array(30)].map((_,i)=>`<circle cx="${(i*263)%1080}" cy="${(i*149)%900+80}" r="${2+i%3}" fill="#fff" opacity="${.4+.6*Math.abs(Math.sin(t*2+i))}"/>`).join("")+moon(830,420,1)+`<g opacity=".55">${SA.hills+SA.ground}</g><rect x="-300" y="-300" width="1680" height="2600" fill="#1b1f4a" opacity=".35"/>`; }
+window.render=function(t){
+  const beats=[
+  sbeat(0,(t)=>({w:smap(t,S(1)-.1)}),{z:1.04,dz:.06}),
+  sbeat(1,(t)=>{ const tw_=WF(1,"twelve"); return {w:meadow(t,{path:false})+flower(320,980,1,t)+bird(690,880,1.25,t)+sheart(720,1250,1.1,t),top:snum(t,1)+big(540,560,"1,200+",150,"#ffd43b",vis(t,tw_))+big(540,690,"HEARTBEATS A MINUTE",76,"#fff",vis(t,tw_+.1))+bpm(540,1520,t,vis(t,tw_))}; },{z:1.08,dz:.06,cy:1050}),
+  sbeat(2,(t)=>{ const f=WF(2,"fifty"); return {w:meadow(t,{path:false})+flower(250,1050,.9,t)+bird(620,1000,1.6,t),top:snum(t,2)+big(540,560,"~50 FLAPS",140,"#ffd43b",vis(t,f))+big(540,690,"EVERY SECOND!",96,"#fff",vis(t,f+.1))}; },{z:1.1,dz:.05}),
+  sbeat(3,(t)=>{ const b=WF(3,"backwards"), k=clamp((t-b)/1.6); return {w:meadow(t,{path:false})+flower(250,1050,.9,t)+bird(lerp(520,800,k),980,1.2,t)+(t>b?`<path d="M${lerp(500,780,k)-80} 1180 L${lerp(500,780,k)+80} 1180" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-dasharray="20 14"/><path d="M${lerp(500,780,k)+80} 1150 l40 30 l-40 30" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>`:"")+scep(200,t,"face",{face:"shock",s:.75}),top:snum(t,3)+sov(t,3,"backwards",560,"IT FLIES BACKWARDS!",100,"#ffd43b")}; }),
+  sbeat(4,(t)=>{ const tp=WF(4,"torpor"); return {w:nightMeadow(t)+tr(540,1100,1,0,`<path d="M0 0 Q-20 300 10 500" stroke="${OL}" stroke-width="20" fill="none"/><path d="M0 0 Q-20 300 10 500" stroke="#2f9e44" stroke-width="10" fill="none"/>`)+tr(560,1080,.9,10,bird(0,0,1,0).replace(/opacity="\.25"/g,'opacity="0"'))+zz(t,640,960)+bpm(540,1520,t*.15,.8),top:sov(t,4,"torpor",560,"DEEP SLEEP: TORPOR",96,"#d0bfff")+sov(t,4,"slows",1450,"HEART SLOWS RIGHT DOWN",84,"#fff")}; }),
+  sbeat(5,(t)=>({w:meadow(t)+bird(540,760,.7,t)+narr(300,t,"point")+scep(780,t,"up",{face:"shock"}),top:sov(t,5,"which",420,"WHICH FACT GOT YOU?",96,"#ffd43b")+sfollow(t,5)})),
+  ];
+  srun(t,beats,["OFF TO SEE THE","TINIEST ENGINE","#ffd43b"]);
+};
