@@ -64,3 +64,9 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - 2026-12-21 07:00 UTC (stats.json): 1% Better Every Day = 791 YT views + 4 likes in ~3 h (stalled Shorts before it: 1-7 views). IG 5 likes. Keep the hook rule.
 
 - 2026-12-24: "20-20-20 rule" (sharp first frame, eye-health tip asking "Are you reading this on a screen right now?") got 341 TikTok views + 14 likes in ~6 h, the first TikTok past ~170. The owner posted it the usual way (caption only, no sound), so the video itself made the difference. Earlier TikToks: 124-172 each. Same day it had only 5 YouTube views at 5.5 h (others had hundreds); recheck.
+
+## 2026-12-27 04:15 UTC: second YouTube stall
+- Owner: "Youtube has stuck again". stats.json (02:24 UTC): 21-23 Dec Shorts got 469-1,116 YT views each; every Short since 24 Dec is at 8-62 (20-20-20 15, atom 17, Genghis 8, platypus 62, free trials 34, first call 30, vampire squid 19, seizure 39, holland 9; long-form 6). TikTok steady at 250-420 on the same videos, so the videos themselves are not the problem.
+- Same pattern as the 19-20 Dec stall (YouTube only, TikTok fine), which cleared by itself after ~1.5 days. This one is 3+ days and overlaps Christmas.
+- Not the cause: the "#shorts" title tag (24 Dec still had it), the uploader (manual upload was no better last time), voice D (stall began 24 Dec, voice D from 25 Dec).
+- Possible: low "stayed to watch" on 24 Dec Shorts making YouTube stop testing new ones; two off-topic Hamlet episodes posted to the channel on 25 Dec. Need the owner's Studio "Viewed vs swiped away" numbers to tell.
