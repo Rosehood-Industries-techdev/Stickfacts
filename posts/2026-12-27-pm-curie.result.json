@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "ok": true,
+  "at": "2026-12-27T15:10:20.865952+00:00",
+  "id": "E-uHuV9G9LU",
+  "url": "https://youtube.com/shorts/E-uHuV9G9LU",
+  "privacy": "public"
+ },
+ "instagram": {
+  "ok": false,
+  "tries": 1,
+  "error": "Instagram processing failed: {'id': '17917355832373695', 'status': 'Error: Media upload has failed with error code 2207077', 'status_code': 'ERROR'}",
+  "at": "2026-12-27T15:10:20.865952+00:00"
+ },
+ "tiktok": {
+  "ok": true,
+  "at": "2026-12-27T15:10:20.865952+00:00",
+  "mode": "inbox_draft",
+  "publish_id": "v_inbox_file~v2.7724001299330697236",
+  "note": "Open TikTok inbox notification to finish posting; paste the caption from posts/*.json"
+ }
+}
