@@ -9,3 +9,4 @@ __pycache__/
 engine/*/render.log
 engine/*/voice.log
 engine/*/mix.log
+engine/*/voice.out
