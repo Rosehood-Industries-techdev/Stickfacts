@@ -17,9 +17,9 @@ function piggy(x,y,s,t,coin){ let g=`<ellipse cx="0" cy="130" rx="170" ry="22" f
 window.render=function(t){
   const beats=[
   sbeat(0,(t)=>({w:meadow(t)+pie(470,1060,1.25,clamp(t/.6),clamp((t-.6)/.5),clamp((t-1.1)/.5),-1)+narr(880,t,"point",{s:.9}),top:sov0(t,1500,"50 / 30 / 20",130,"#ffd43b")}),{z:1.02}),
-  sbeat(1,(t)=>{ const r=WF(1,"rent"), f=WF(1,"food"), b=WF(1,"bills"); return {w:room(t)+pie(540,900,.75,1,1,1,0)+pop5(250,1300,vis(t,r),house(250,1300,1))+pop5(540,1320,vis(t,f),basket(540,1320,1))+pop5(830,1300,vis(t,b),bill(830,1300,1)),top:sov(t,1,"needs",560,"50% NEEDS",130,"#74c0fc")}; }),
-  sbeat(2,(t)=>{ const f=WF(2,"fun"), tk=WF(2,"takeaways"); return {w:room(t)+pie(540,900,.75,1,1,1,1)+pop5(300,1310,vis(t,f),pad(300,1310,1.1))+pop5(780,1310,vis(t,tk),takeaway(780,1310,1.1)),top:sov(t,2,"wants",560,"30% WANTS",130,"#ffa94d")}; }),
-  sbeat(3,(t)=>{ const d=WF(3,"debt"); return {w:room(t)+pie(540,880,.7,1,1,1,2)+piggy(470,1330,.9,t,true)+(t>d?big(850,1250,"DEBT ↓",70,"#8ce99a",vis(t,d)):""),top:sov(t,3,"savings",560,"20% SAVINGS",124,"#8ce99a")}; }),
+  sbeat(1,(t)=>{ const r=WF(1,"rent"), f=WF(1,"food"), b=WF(1,"bills"); return {w:room(t)+pie(540,900,.75,1,1,1,0)+pop5(250,1300,vis(t,r),house(240,1300,1.5))+pop5(540,1320,vis(t,f),basket(540,1320,1.5))+pop5(830,1300,vis(t,b),bill(840,1300,1.5)),top:sov(t,1,"needs",560,"50% NEEDS",130,"#74c0fc")}; }),
+  sbeat(2,(t)=>{ const f=WF(2,"fun"), tk=WF(2,"takeaways"); return {w:room(t)+pie(540,900,.75,1,1,1,1)+pop5(300,1310,vis(t,f),pad(300,1310,1.6))+pop5(780,1310,vis(t,tk),takeaway(790,1310,1.6)),top:sov(t,2,"wants",560,"30% WANTS",130,"#ffa94d")}; }),
+  sbeat(3,(t)=>{ const d=WF(3,"debt"); return {w:room(t)+pie(540,880,.7,1,1,1,2)+piggy(450,1340,1.15,t,true)+(t>d?big(850,1250,"DEBT ↓",70,"#8ce99a",vis(t,d)):""),top:sov(t,3,"savings",560,"20% SAVINGS",124,"#8ce99a")}; }),
   sbeat(4,(t)=>({w:room(t)+pie(470,1000,1,1,1,1,-1)+tr(470,1000,1,Math.sin(t*2)*6,"")+scep(860,t,"think",{s:.85}),top:sov(t,4,"starting",560,"A STARTING POINT",104,"#fff")+sov(t,4,"adjust",1500,"ADJUST IT TO YOUR LIFE",88,"#ffd43b")})),
   sbeat(5,(t)=>({w:meadow(t)+piggy(540,950,.55,t,true)+narr(300,t,"point")+scep(780,t,"up",{face:"shock"}),top:sov(t,5,"try",420,"WOULD YOU TRY IT?",100,"#ffd43b")+sov(t,5,"payday",1500,"SAVE THIS FOR PAYDAY",88,"#fff")+sfollow(t,5)})),
   ];
