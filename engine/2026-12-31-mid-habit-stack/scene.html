@@ -30,12 +30,16 @@ function followSign(t,i){ const fo=WF(i,"follow"); return pop5(540,700,vis(t,fo)
 function numSlam(t,i){ const w=T.segs[i].words; for(const x of w){ const b=x[0].toLowerCase().replace(/[^a-z]/g,""); if(b==="number"){ const nx=w[w.indexOf(x)+1]; const n={one:1,two:2,three:3,four:4,five:5}[(nx?nx[0]:"").toLowerCase().replace(/[^a-z]/g,"")]; if(n) return slam(t,x[1],"#"+n)+flash(t,x[1]); } } return ""; }
 function water(t,col){ let g=`<rect x="-400" y="-400" width="1880" height="2720" fill="${col||"#0b4f6c"}"/>`; for(let i=0;i<14;i++){ const p=(t*.25+i*.13)%1; g+=`<circle cx="${80+i*70}" cy="${1700-p*1400}" r="${8+i%3*4}" fill="none" stroke="#a5d8ff" stroke-width="3" opacity="${.6*(1-p)}"/>`; } return g; }
 function snowfall(t,n){ let g=""; for(let i=0;i<(n||30);i++){ const p=(t*.08+i*.033)%1; g+=`<circle cx="${(i*137)%1080+Math.sin(t+i)*20}" cy="${300+p*1300}" r="${3+i%3*2}" fill="#e9ecef" opacity=".7"/>`; } return g; }
+
+window.HIT0=true; // 2026-12-27 action-first opener: camera slam + speed burst + hook slam in the first 0.75 s
+// ov0: like ov but already on screen from frame 0 (first-frame payoff text, 2026-12-27)
+function ov0(t,i,w,y,str,fs,col){ fs=fs||96; fs=Math.min(fs,990*fs/tw(str,fs)); return txt(t,-.3,y,str,fs,col||INK); }
 // Useful: habit stacking for New Year's resolutions
 function mug(x,y,s,t){ return g5(x,y,s,0,`<rect x="-60" y="-70" width="120" height="140" rx="14" fill="#fff" ${P5}/><path d="M60 -30 Q110 -30 110 10 Q110 40 60 40" fill="none" ${P5}/>`+[0,1].map(i=>`<path d="M${-20+i*40} -90 q-14 -30 0 -60" fill="none" stroke="#adb5bd" stroke-width="6" opacity="${.5+.5*Math.sin(t*3+i)}"/>`).join("")); }
 function block(x,y,s,txt,c,k){ return k>0?g5(x,y-(1-k)*200,s,0,`<rect x="-200" y="-55" width="400" height="110" rx="16" fill="${c}" ${P5}/><text y="18" text-anchor="middle" ${MK} font-size="46" fill="${INK}">${txt}</text>`):""; }
 window.render=function(t){
   const shots=[
-  beat(0,"day",(t)=>({m:calendar(540,1020,1.1,"JAN","1",0)+who(860,t,"narrator","point",{e:"happy",m:"grin"},{s:1}),scr:ov(t,0,"resolution",1500,"KEEP YOUR RESOLUTION",86,RED)}),{z:1.12}),
+  beat(0,"day",(t)=>({m:calendar(540,1020,1.1,"JAN","1",0)+who(860,t,"narrator","point",{e:"happy",m:"grin"},{s:1}),scr:ov0(t,0,"resolution",1500,"KEEP YOUR RESOLUTION",86,RED)}),{z:1.12}),
   beat(1,"indoor",(t)=>({m:block(540,1180,1.2,"OLD HABIT",Y,1)+block(540,1040,1.2,"+ NEW HABIT",GRN,clamp((t-WF(1,"tie"))*3)),scr:ov(t,1,"already",430,"TIE IT TO SOMETHING",80,INK)+ovc(t,1,"already",560,"YOU ALREADY DO",72,INK,Y)})),
   beat(2,"indoor",(t)=>{ const pu=WF(2,"ten"), br=WF(2,"brush"), pg=WF(2,"one"); return {m:t<br?mug(330,1100,1.2,t)+who(760,t,"sceptic",t>pu?POSES.up:POSES.idle,{e:"happy",m:"grin"},{squash:t>pu?Math.abs(Math.sin(t*6))*.15:0}):who(540,t,"sceptic",t>pg?"hold":"idle",{e:"dot",m:"smile"}),scr:(t<br?ov(t,2,"coffee",430,"COFFEE → 10 PUSH-UPS",76,INK):ov(t,2,"brush",430,"TEETH → 1 PAGE",86,INK))}; }),
   beat(3,"indoor",(t)=>({m:block(540,1180,1.2,"OLD HABIT",Y,1)+block(540,1040,1.2,"NEW HABIT",GRN,1)+g5(800,960,1,0,`<path d="M0 -60 Q40 -60 40 -20 L40 20 L-40 20 L-40 -20 Q-40 -60 0 -60Z M-50 20 L50 20 L60 40 L-60 40Z" fill="${Y}" ${P5}/>`),scr:ov(t,3,"reminder",430,"THE OLD ONE = THE REMINDER",66,INK)+ovc(t,3,"willpower",560,"NO WILLPOWER NEEDED",66,"#fff",GRN)})),

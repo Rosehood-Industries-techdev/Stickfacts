@@ -30,6 +30,10 @@ function followSign(t,i){ const fo=WF(i,"follow"); return pop5(540,700,vis(t,fo)
 function numSlam(t,i){ const w=T.segs[i].words; for(const x of w){ const b=x[0].toLowerCase().replace(/[^a-z]/g,""); if(b==="number"){ const nx=w[w.indexOf(x)+1]; const n={one:1,two:2,three:3,four:4,five:5}[(nx?nx[0]:"").toLowerCase().replace(/[^a-z]/g,"")]; if(n) return slam(t,x[1],"#"+n)+flash(t,x[1]); } } return ""; }
 function water(t,col){ let g=`<rect x="-400" y="-400" width="1880" height="2720" fill="${col||"#0b4f6c"}"/>`; for(let i=0;i<14;i++){ const p=(t*.25+i*.13)%1; g+=`<circle cx="${80+i*70}" cy="${1700-p*1400}" r="${8+i%3*4}" fill="none" stroke="#a5d8ff" stroke-width="3" opacity="${.6*(1-p)}"/>`; } return g; }
 function snowfall(t,n){ let g=""; for(let i=0;i<(n||30);i++){ const p=(t*.08+i*.033)%1; g+=`<circle cx="${(i*137)%1080+Math.sin(t+i)*20}" cy="${300+p*1300}" r="${3+i%3*2}" fill="#e9ecef" opacity=".7"/>`; } return g; }
+
+window.HIT0=true; // 2026-12-27 action-first opener: camera slam + speed burst + hook slam in the first 0.75 s
+// ov0: like ov but already on screen from frame 0 (first-frame payoff text, 2026-12-27)
+function ov0(t,i,w,y,str,fs,col){ fs=fs||96; fs=Math.min(fs,990*fs/tw(str,fs)); return txt(t,-.3,y,str,fs,col||INK); }
 // Wow: New Year takes ~26 h (Kiribati Line Islands first at UTC+14, Baker Island last at UTC-12, American Samoa last inhabited at UTC-11)
 function globe(x,y,s,t,k){ let g=`<circle r="260" fill="#4dabf7" ${P5}/><path d="M-120 -120 Q-60 -180 0 -140 Q40 -60 -40 -20 Q-140 0 -120 -120Z M60 40 Q140 10 180 80 Q140 180 60 140Z" fill="#69db7c" ${P5} stroke-width="5"/>`;
   g+=`<path d="M0 -260 A260 260 0 0 1 0 260 A${260*Math.abs(Math.cos(k*Math.PI))} 260 0 0 ${k<.5?0:1} 0 -260Z" fill="#0b1026" opacity=".45"/>`; return g5(x,y,s,0,g); }
@@ -38,7 +42,7 @@ function fireworks(t,t0,x,y,c){ if(t<t0) return ""; const p=((t-t0)*.7)%1; let g
 window.render=function(t){
   const night=`<rect x="-400" y="-400" width="1880" height="2720" fill="#1b2b5e"/><rect x="-400" y="${FL7}" width="1880" height="900" fill="#2b3f7a"/><path d="M-400 ${FL7} L1480 ${FL7}" ${P5} stroke="#0b1026"/>`;
   const shots=[
-  beat(0,"none",(t)=>({m:night+fireworks(t,0,250,880,Y)+fireworks(t,.4,830,820,"#ff8787")+fireworks(t,.8,540,760,"#74c0fc")+who(540,t,"narrator","up",{e:"happy",m:"grin"}),scr:ov(t,0,"twenty",1500,"26 HOURS!",130,Y)}),{z:1.12}),
+  beat(0,"none",(t)=>({m:night+fireworks(t,0,250,880,Y)+fireworks(t,.4,830,820,"#ff8787")+fireworks(t,.8,540,760,"#74c0fc")+who(540,t,"narrator","up",{e:"happy",m:"grin"}),scr:ov0(t,0,"twenty",1500,"26 HOURS!",130,Y)}),{z:1.12}),
   beat(1,"none",(t)=>({m:night+globe(540,1240,1.05,t,.1)+pin(730,1110,1.2,"FIRST!",GRN,clamp((t-WF(1,"first"))*3))+fireworks(t,WF(1,"midnight"),760,900,Y),scr:ov(t,1,"kiribati",430,"KIRIBATI (LINE ISLANDS)",72,"#fff")+ovc(t,1,"first",560,"FIRST TO MIDNIGHT",68,INK,Y)})),
   beat(2,"none",(t)=>({m:night+globe(540,1240,1.05,t,.85)+pin(360,1120,1.2,"LAST(ISH)",RED,clamp((t-WF(2,"last"))*3)),scr:ov(t,2,"samoa",430,"AMERICAN SAMOA",86,"#fff")+ovc(t,2,"day",560,"ABOUT A DAY LATER",66,INK,Y)})),
   beat(3,"none",(t)=>({m:night+water(t,"#0b2545")+g5(540,1150,1.4,0,`<ellipse rx="160" ry="40" fill="#e9d8a6" ${P5}/><path d="M-40 -30 L-40 -110 M-40 -110 Q0 -130 30 -100" fill="none" ${P5}/>`)+(t>WF(3,"last")?pin(540,1080,1.2,"LAST!",RED,1):""),scr:ov(t,3,"baker",430,"BAKER ISLAND",96,"#fff")+ovc(t,3,"uninhabited",560,"NOBODY LIVES THERE",66,INK,Y)})),

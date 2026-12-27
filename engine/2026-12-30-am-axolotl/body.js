@@ -9,7 +9,7 @@ function axo(x,y,s,t,o){ o=o||{}; const leg=o.leg===undefined?1:o.leg, w=Math.si
 window.render=function(t){
   const tank="#3bc9db";
   const shots=[
-  beat(0,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t)+`<text x="540" y="1480" text-anchor="middle" ${MK} font-size="70" fill="#fff">*sparkle*</text>`,scr:ov0(t,0,"anything",1500,"REGROWS ANYTHING",100,"#fff")}),{z:1.12}),
+  beat(0,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t),scr:ov0(t,0,"anything",1500,"REGROWS ANYTHING",100,"#fff")}),{z:1.12}),
   beat(1,"none",(t)=>{ const gb=WF(1,"grows"); return {m:water(t,"#1098ad")+axo(560,1260,1.4,t,{leg:t<WF(1,"leg")?1:t<gb?0:clamp((t-gb)*.8)}),scr:numSlam(t,1)+ov(t,1,"leg",430,"LOST A LEG?",96,"#fff")+ovc(t,1,"no",560,"GROWS BACK · NO SCAR",64,INK,Y)}; }),
   beat(2,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.4,t,{heart:t>WF(2,"heart")}),scr:numSlam(t,2)+ov(t,2,"heart",430,"HEART",96,RED)+ov(t,2,"spinal",540,"SPINAL CORD",86,"#fff")+ov(t,2,"brain",650,"BRAIN!",110,Y)})),
   beat(3,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t),scr:numSlam(t,3)+ov(t,3,"baby",430,"A BABY FOREVER",96,"#fff")+ovc(t,3,"gills",560,"THE FRILLS = GILLS",66,INK,Y)}),{dz:.25}),

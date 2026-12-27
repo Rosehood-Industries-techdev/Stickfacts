@@ -30,6 +30,10 @@ function followSign(t,i){ const fo=WF(i,"follow"); return pop5(540,700,vis(t,fo)
 function numSlam(t,i){ const w=T.segs[i].words; for(const x of w){ const b=x[0].toLowerCase().replace(/[^a-z]/g,""); if(b==="number"){ const nx=w[w.indexOf(x)+1]; const n={one:1,two:2,three:3,four:4,five:5}[(nx?nx[0]:"").toLowerCase().replace(/[^a-z]/g,"")]; if(n) return slam(t,x[1],"#"+n)+flash(t,x[1]); } } return ""; }
 function water(t,col){ let g=`<rect x="-400" y="-400" width="1880" height="2720" fill="${col||"#0b4f6c"}"/>`; for(let i=0;i<14;i++){ const p=(t*.25+i*.13)%1; g+=`<circle cx="${80+i*70}" cy="${1700-p*1400}" r="${8+i%3*4}" fill="none" stroke="#a5d8ff" stroke-width="3" opacity="${.6*(1-p)}"/>`; } return g; }
 function snowfall(t,n){ let g=""; for(let i=0;i<(n||30);i++){ const p=(t*.08+i*.033)%1; g+=`<circle cx="${(i*137)%1080+Math.sin(t+i)*20}" cy="${300+p*1300}" r="${3+i%3*2}" fill="#e9ecef" opacity=".7"/>`; } return g; }
+
+window.HIT0=true; // 2026-12-27 action-first opener: camera slam + speed burst + hook slam in the first 0.75 s
+// ov0: like ov but already on screen from frame 0 (first-frame payoff text, 2026-12-27)
+function ov0(t,i,w,y,str,fs,col){ fs=fs||96; fs=Math.min(fs,990*fs/tw(str,fs)); return txt(t,-.3,y,str,fs,col||INK); }
 // Weird Animal Fact #6: axolotl
 function axo(x,y,s,t,o){ o=o||{}; const leg=o.leg===undefined?1:o.leg, w=Math.sin(t*3)*6; let g=`<path d="M60 0 Q260 ${-20+w} 330 ${10+w} Q260 50 60 40Z" fill="#fcc2d7" ${P5}/>`;
   g+=`<path d="M-40 40 L-60 ${40+90*leg} M80 40 L90 ${40+90*leg}" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><path d="M-30 40 L-10 130 M100 40 L120 130" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>`;
@@ -41,7 +45,7 @@ function axo(x,y,s,t,o){ o=o||{}; const leg=o.leg===undefined?1:o.leg, w=Math.si
 window.render=function(t){
   const tank="#3bc9db";
   const shots=[
-  beat(0,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t)+`<text x="540" y="1480" text-anchor="middle" ${MK} font-size="70" fill="#fff">*sparkle*</text>`,scr:ov(t,0,"anything",1500,"REGROWS ANYTHING",100,"#fff")}),{z:1.12}),
+  beat(0,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t),scr:ov0(t,0,"anything",1500,"REGROWS ANYTHING",100,"#fff")}),{z:1.12}),
   beat(1,"none",(t)=>{ const gb=WF(1,"grows"); return {m:water(t,"#1098ad")+axo(560,1260,1.4,t,{leg:t<WF(1,"leg")?1:t<gb?0:clamp((t-gb)*.8)}),scr:numSlam(t,1)+ov(t,1,"leg",430,"LOST A LEG?",96,"#fff")+ovc(t,1,"no",560,"GROWS BACK · NO SCAR",64,INK,Y)}; }),
   beat(2,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.4,t,{heart:t>WF(2,"heart")}),scr:numSlam(t,2)+ov(t,2,"heart",430,"HEART",96,RED)+ov(t,2,"spinal",540,"SPINAL CORD",86,"#fff")+ov(t,2,"brain",650,"BRAIN!",110,Y)})),
   beat(3,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t),scr:numSlam(t,3)+ov(t,3,"baby",430,"A BABY FOREVER",96,"#fff")+ovc(t,3,"gills",560,"THE FRILLS = GILLS",66,INK,Y)}),{dz:.25}),

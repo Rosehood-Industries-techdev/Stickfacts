@@ -30,11 +30,15 @@ function followSign(t,i){ const fo=WF(i,"follow"); return pop5(540,700,vis(t,fo)
 function numSlam(t,i){ const w=T.segs[i].words; for(const x of w){ const b=x[0].toLowerCase().replace(/[^a-z]/g,""); if(b==="number"){ const nx=w[w.indexOf(x)+1]; const n={one:1,two:2,three:3,four:4,five:5}[(nx?nx[0]:"").toLowerCase().replace(/[^a-z]/g,"")]; if(n) return slam(t,x[1],"#"+n)+flash(t,x[1]); } } return ""; }
 function water(t,col){ let g=`<rect x="-400" y="-400" width="1880" height="2720" fill="${col||"#0b4f6c"}"/>`; for(let i=0;i<14;i++){ const p=(t*.25+i*.13)%1; g+=`<circle cx="${80+i*70}" cy="${1700-p*1400}" r="${8+i%3*4}" fill="none" stroke="#a5d8ff" stroke-width="3" opacity="${.6*(1-p)}"/>`; } return g; }
 function snowfall(t,n){ let g=""; for(let i=0;i<(n||30);i++){ const p=(t*.08+i*.033)%1; g+=`<circle cx="${(i*137)%1080+Math.sin(t+i)*20}" cy="${300+p*1300}" r="${3+i%3*2}" fill="#e9ecef" opacity=".7"/>`; } return g; }
+
+window.HIT0=true; // 2026-12-27 action-first opener: camera slam + speed burst + hook slam in the first 0.75 s
+// ov0: like ov but already on screen from frame 0 (first-frame payoff text, 2026-12-27)
+function ov0(t,i,w,y,str,fs,col){ fs=fs||96; fs=Math.min(fs,990*fs/tw(str,fs)); return txt(t,-.3,y,str,fs,col||INK); }
 // Useful: adult choking first aid (UK Resus Council / NHS: 5 back blows, 5 abdominal thrusts, call 999/112)
 function hand(x,y,s,r){ return g5(x,y,s,r||0,`<path d="M-40 -30 Q-50 30 0 40 Q50 30 40 -30Z" fill="#fff" ${P5}/>`); }
 window.render=function(t){
   const shots=[
-  beat(0,"indoor",(t)=>({m:who(540,t,"sceptic",POSES.hold2,{e:"wide",m:"o",brow:1},{lean:.2,squash:Math.abs(Math.sin(t*10))*.06}),scr:ov(t,0,"choking",1500,"CAN'T SPEAK OR COUGH?",80,RED)}),{z:1.12}),
+  beat(0,"indoor",(t)=>({m:who(540,t,"sceptic",POSES.hold2,{e:"wide",m:"o",brow:1},{lean:.2,squash:Math.abs(Math.sin(t*10))*.06}),scr:ov0(t,0,"choking",1500,"CAN'T SPEAK OR COUGH?",80,RED)}),{z:1.12}),
   beat(1,"indoor",(t)=>{ const n=Math.floor(Math.max(0,t-WF(1,"five"))*2.5), hit=Math.abs(Math.sin(t*8)); return {m:who(470,t,"sceptic","idle",{e:"wide",m:"o"},{lean:.4,squash:hit*.05})+who(720,t,"narrator",POSES.point,{e:"dot",m:"flat"},{flip:true})+hand(610,940-hit*20,.9),scr:ov(t,1,"forward",430,"LEAN THEM FORWARD",86,INK)+ovc(t,1,"back",560,`5 BACK BLOWS (${Math.min(5,n)})`,72,"#fff",RED)}; }),
   beat(2,"indoor",(t)=>({m:who(560,t,"sceptic","idle",{e:"wide",m:"o"},{lean:.25})+who(640,t,"narrator",POSES.hold,{e:"dot",m:"flat"},{flip:true,s:1.05})+`<path d="M590 ${1000-Math.abs(Math.sin(t*6))*40} l0 -50 l-20 20 m20 -20 l20 20" stroke="${RED}" stroke-width="8" fill="none"/>`,scr:ov(t,2,"stuck",430,"STILL STUCK?",96,INK)+ovc(t,2,"abdominal",560,"5 ABDOMINAL THRUSTS",68,"#fff",RED)+ov(t,2,"upwards",690,"IN & UP",90,RED)})),
   beat(3,"indoor",(t)=>({m:phone7(540,1100,1.2,"CALL",t>WF(3,"ambulance")?1:0),scr:ov(t,3,"switching",430,"KEEP SWITCHING",90,INK)+ov(t,3,"ambulance",560,"CALL AN AMBULANCE",86,RED)+flash(t,WF(3,"ambulance"))})),
