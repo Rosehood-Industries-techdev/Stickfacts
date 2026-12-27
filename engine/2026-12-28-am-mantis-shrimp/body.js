@@ -1,28 +1,27 @@
-// Weird Animal Fact #4: mantis shrimp (length test)
-function mantis(x,y,s,t,o){ o=o||{}; const pk=o.punch||0, cols=["#20c997","#51cf66","#fcc419","#ff922b","#ff6b6b","#4dabf7"]; let g="";
-  // tail fan (right) -> segments -> head (left). Faces left; the club shoots left.
-  g+=`<path d="M230 0 L320 -70 L340 0 L320 70Z" fill="#4dabf7" ${P5}/>`;
-  for(let i=5;i>=0;i--) g+=`<ellipse cx="${200-i*62}" cy="${Math.sin(i*.6+t*2)*6}" rx="56" ry="${62+i*4}" fill="${cols[i]}" ${P5}/>`;
-  g+=`<path d="M-150 -40 Q-260 -60 -280 0 Q-260 50 -150 40Z" fill="#20c997" ${P5}/>`;
-  for(const [ex,ey] of [[-240,-150],[-200,-160]]) g+=`<path d="M-230 -40 L${ex} ${ey+20}" stroke="${INK}" stroke-width="7"/><ellipse cx="${ex}" cy="${ey}" rx="22" ry="30" fill="#ffd43b" ${P5} stroke-width="5"/><path d="M${ex-18} ${ey} L${ex+18} ${ey}" stroke="${INK}" stroke-width="6"/>`;
-  g+=`<path d="M-270 -20 Q-330 -90 -360 -110 M-265 -10 Q-340 -50 -380 -50" fill="none" stroke="${INK}" stroke-width="4"/>`;
-  const cx=-250-pk*170, cy=70; g+=`<path d="M-180 50 L-220 110 L${cx+30} ${cy+20}" fill="none" stroke="#ff6b6b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M-180 50 L-220 110 L${cx+30} ${cy+20}" fill="none" stroke="${INK}" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity=".0"/><circle cx="${cx}" cy="${cy+20}" r="30" fill="#ff6b6b" ${P5}/>`;
-  if(pk>.8) g+=`<path d="M${cx-40} ${cy+20} l-60 -40 M${cx-40} ${cy+20} l-70 0 M${cx-40} ${cy+20} l-60 40" stroke="${Y}" stroke-width="10" stroke-linecap="round"/>`;
-  for(let i=0;i<4;i++) g+=`<path d="M${120-i*60} 60 l-10 50" stroke="${INK}" stroke-width="6"/>`;
-  return g5(x,y,s,0,g); }
-function bubble(x,y,r,t,k){ return k>0?`<circle cx="${x}" cy="${y}" r="${r*k}" fill="none" stroke="#e7f5ff" stroke-width="8"/>`+(k>.8?`<circle cx="${x}" cy="${y}" r="${r*.5}" fill="#fff9db" opacity="${(k-.8)*5}"/>`:""):""; }
-function glass(x,y,s,crack){ let g=`<rect x="-160" y="-200" width="320" height="400" fill="#d0ebff" opacity=".5" ${P5}/>`; if(crack) g+=`<path d="M0 0 L60 -90 M0 0 L-70 -70 M0 0 L80 60 M0 0 L-50 100 M0 0 L-100 10" stroke="${INK}" stroke-width="5"/>`; return g5(x,y,s,0,g); }
-function eyecol(x,y,n,col){ let g=""; for(let i=0;i<n;i++) g+=`<rect x="${x-n*22+i*44}" y="${y}" width="36" height="80" rx="8" fill="hsl(${i*360/n},80%,60%)" ${P5} stroke-width="4"/>`; return g; }
+// Weird Animal Fact #4: mantis shrimp — SHADED STYLE (2026-12-27 remake)
+const XD=`<radialGradient id="shade" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient><radialGradient id="bub" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".7" stop-color="#e7f5ff" stop-opacity=".25"/><stop offset="1" stop-color="#a5d8ff" stop-opacity=".6"/></radialGradient>`;
+function smantis(x,y,s,t,pk){ pk=pk||0; const cols=["#20c997","#51cf66","#fcc419","#ff922b","#ff6b6b","#4dabf7"]; let g=`<ellipse cx="0" cy="150" rx="330" ry="30" fill="#000" opacity=".25" filter="url(#blur)"/>`;
+  g+=`<path d="M230 0 L330 -80 L350 0 L330 80Z" fill="#4dabf7" stroke="${OL}" stroke-width="7"/><path d="M240 0 L325 -60" stroke="#a5d8ff" stroke-width="6"/>`;
+  for(let i=5;i>=0;i--){ const cx=200-i*62, cy=Math.sin(i*.6+t*2)*6, ry=62+i*4; g+=`<ellipse cx="${cx}" cy="${cy}" rx="58" ry="${ry}" fill="${cols[i]}" stroke="${OL}" stroke-width="7"/><ellipse cx="${cx}" cy="${cy}" rx="58" ry="${ry}" fill="url(#shade)"/>`; }
+  g+=`<path d="M-150 -40 Q-260 -60 -285 0 Q-260 50 -150 40Z" fill="#20c997" stroke="${OL}" stroke-width="7"/><path d="M-170 -30 Q-240 -40 -262 -8" stroke="#c3fae8" stroke-width="7" fill="none"/>`;
+  for(const [ex,ey] of [[-245,-155],[-200,-168]]){ const lk=Math.sin(t*3+ex)*10; g+=`<path d="M-230 -40 L${ex+lk} ${ey+22}" stroke="${OL}" stroke-width="8"/><ellipse cx="${ex+lk}" cy="${ey}" rx="24" ry="32" fill="url(#gold)" stroke="${OL}" stroke-width="5"/><path d="M${ex+lk-20} ${ey} L${ex+lk+20} ${ey}" stroke="${OL}" stroke-width="6"/><circle cx="${ex+lk-8}" cy="${ey-12}" r="5" fill="#fff"/>`; }
+  g+=`<path d="M-275 -20 Q-335 -95 -370 -115 M-268 -10 Q-345 -55 -390 -55" fill="none" stroke="${OL}" stroke-width="5"/>`;
+  const cx=-250-pk*190, cy=90; g+=`<path d="M-180 50 L-225 115 L${cx+30} ${cy}" fill="none" stroke="${OL}" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><path d="M-180 50 L-225 115 L${cx+30} ${cy}" fill="none" stroke="#ff6b6b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><circle cx="${cx}" cy="${cy}" r="34" fill="url(#heartg)" stroke="${OL}" stroke-width="7"/>`;
+  if(pk>.8) g+=`<path d="M${cx-50} ${cy} l-70 -45 M${cx-50} ${cy} l-80 0 M${cx-50} ${cy} l-70 45" stroke="#ffd43b" stroke-width="12" stroke-linecap="round"/>`;
+  for(let i=0;i<4;i++) g+=`<path d="M${120-i*60} 60 l-12 55" stroke="${OL}" stroke-width="7"/>`;
+  return tr(x,y,s,0,g); }
+function cav(x,y,r,k){ return k>0?`<circle cx="${x}" cy="${y}" r="${r*k}" fill="url(#bub)" stroke="#e7f5ff" stroke-width="8"/>`+(k>.85?`<circle cx="${x}" cy="${y}" r="${r*.6}" fill="#fff9db" opacity="${(k-.85)*6}"/>`:""):""; }
+function tank(x,y,s,crack){ let g=`<rect x="-190" y="-230" width="380" height="460" rx="16" fill="#a5d8ff" fill-opacity=".45" stroke="${OL}" stroke-width="10"/><path d="M-160 -200 L-160 190" stroke="#fff" stroke-width="10" opacity=".7"/>`; if(crack) g+=`<path d="M40 -20 L110 -120 M40 -20 L-40 -110 M40 -20 L140 60 M40 -20 L-20 110 M40 -20 L-90 10" stroke="${OL}" stroke-width="7"/>`; return tr(x,y,s,0,g); }
+function cols(x,y,n){ let g=""; for(let i=0;i<n;i++) g+=`<rect x="${x-n*24+i*48}" y="${y}" width="40" height="90" rx="10" fill="hsl(${i*360/n},80%,60%)" stroke="${OL}" stroke-width="5"/><rect x="${x-n*24+i*48+6}" y="${y+8}" width="10" height="70" rx="4" fill="#fff" opacity=".5"/>`; return g; }
 window.render=function(t){
-  const sea="#0b4f6c";
-  const shots=[
-  beat(0,"none",(t)=>{ const pp=WF(0,"powerful"), k=Math.max(clamp((t-pp)*6), t<.5?Math.abs(Math.sin(t*9)):0); return {m:water(t,sea)+mantis(640,1150,1.05,t,{punch:k})+bubble(230,1220,120,t,k),scr:ov(t,0,"powerful",1500,"POW!",150,Y)+flash(t,pp)}; },{z:1.12}),
-  beat(1,"none",(t)=>{ const e=WF(1,"eighty"); return {m:water(t,sea)+mantis(640,1150,1,t,{punch:clamp((t-e)*6)}),scr:numSlam(t,1)+ovc(t,1,"eighty",430,"~80 KM/H",90,INK,Y)+ov(t,1,"blink",560,"FASTER THAN A BLINK",76,"#fff")}; }),
-  beat(2,"none",(t)=>{ const bo=WF(2,"boil"), fl=WF(2,"flash"); return {m:water(t,sea)+mantis(680,1150,1,t,{punch:1})+bubble(260,1220,140,t,clamp((t-bo)*1.5)),scr:numSlam(t,2)+ov(t,2,"boil",430,"THE WATER 'BOILS'",86,"#fff")+ovc(t,2,"flash",560,"FLASH + SECOND HIT",66,INK,Y)+flash(t,fl)}; }),
-  beat(3,"indoor",(t)=>{ const aq=WF(3,"aquarium"); return {m:glass(380,1120,1,t>aq+.3)+mantis(800,1150,.75,t,{punch:clamp((t-aq)*5)}),scr:numSlam(t,3)+ov(t,3,"aquarium",430,"CRACKS GLASS!",110,RED)+ovc(t,3,"plastic",560,"KEPT IN PLASTIC TANKS",62,INK,Y)}; }),
-  beat(4,"indoor",(t)=>{ const sx=WF(4,"sixteen"), th=WF(4,"three"); return {m:(t>sx?eyecol(540,1000,12):"")+(t>th?eyecol(540,1200,3):""),scr:numSlam(t,4)+ov(t,4,"sixteen",430,"UP TO 16 COLOUR SENSORS",72,INK)+ov(t,4,"three",560,"YOU: 3",100,Y)}; },{z:1.15}),
-  beat(5,"indoor",(t)=>{ const ws=WF(5,"worse"); return {m:`<rect x="250" y="980" width="200" height="200" fill="hsl(200,70%,55%)" ${P5}/><rect x="630" y="980" width="200" height="200" fill="hsl(204,70%,55%)" ${P5}/>`+ink(540,1100,"=?",80,INK)+(t>ws?who(540,FL7,"sceptic","hips",{e:"happy",m:"smirk"},{s:.8}):""),scr:numSlam(t,5)+ov(t,5,"worse",430,"WORSE THAN YOU!",100,RED)+ovc(t,5,"similar",560,"AT SIMILAR COLOURS",66,INK,Y)}; }),
-  beat(6,"day",(t)=>({m:mantis(360,1100,.55,t,{punch:Math.abs(Math.sin(t*3))})+who(840,t,"narrator",poseAt6(t,[[0,"point"],[WF(6,"follow"),"pointUp"]])),scr:ov(t,6,"which",430,"WHICH ONE GOT YOU?",84,RED)+followSign(t,6)}),{z:1.15}),
+  const beats=[
+  sbeat(0,(t)=>{ const pp=WF(0,"powerful"), k=Math.max(clamp((t-pp)*6), t<.5?Math.abs(Math.sin(t*9)):0); return {w:sea(t)+smantis(600,1130,1.05,t,k)+cav(200,1220,120,k),top:sov0(t,1500,"POW!",170,"#ffd43b")+flash(t,pp)}; },{z:1.02}),
+  sbeat(1,(t)=>{ const e=WF(1,"eighty"); return {w:sea(t)+smantis(600,1130,1,t,clamp((t-e)*6)),top:snum(t,1)+scount(t,1,"eighty",560,"~80 KM/H",130)+sov(t,1,"blink",1500,"FASTER THAN A BLINK",88,"#fff")}; }),
+  sbeat(2,(t)=>{ const bo=WF(2,"boil"), fl=WF(2,"flash"); return {w:sea(t)+smantis(640,1130,1,t,1)+cav(240,1220,150,clamp((t-bo)*1.5)),top:snum(t,2)+sov(t,2,"boil",560,"THE WATER 'BOILS'",96,"#fff")+sov(t,2,"flash",1500,"FLASH + SECOND HIT",88,"#ffd43b")+flash(t,fl)}; }),
+  sbeat(3,(t)=>{ const aq=WF(3,"aquarium"); return {w:room(t)+tank(380,1100,1,t>aq+.3)+smantis(800,1160,.6,t,clamp((t-aq)*5)),top:snum(t,3)+sov(t,3,"aquarium",560,"CRACKS GLASS!",120,"#ff8787")+sov(t,3,"plastic",1500,"KEPT IN PLASTIC TANKS",86,"#fff")}; }),
+  sbeat(4,(t)=>{ const sx=WF(4,"sixteen"), th=WF(4,"three"); return {w:sea(t)+(t>sx?cols(540,900,12):"")+(t>th?cols(540,1150,3)+narr(860,t,"point",{s:.8}):""),top:snum(t,4)+sov(t,4,"sixteen",560,"UP TO 16 COLOUR SENSORS",80,"#fff")+sov(t,4,"three",1500,"YOU: 3",130,"#ffd43b")}; }),
+  sbeat(5,(t)=>{ const ws=WF(5,"worse"); return {w:room(t)+`<rect x="250" y="900" width="210" height="210" rx="10" fill="hsl(200,70%,55%)" stroke="${OL}" stroke-width="8"/><rect x="620" y="900" width="210" height="210" rx="10" fill="hsl(204,70%,55%)" stroke="${OL}" stroke-width="8"/>`+big(540,1030,"=?",110,"#fff")+(t>ws?scep(540,t,"hips",{s:.85}):""),top:snum(t,5)+sov(t,5,"worse",560,"WORSE THAN YOU!",110,"#ff8787")+sov(t,5,"similar",1500,"AT SIMILAR COLOURS",88,"#fff")}; }),
+  sbeat(6,(t)=>({w:sea(t)+smantis(380,1050,.55,t,Math.abs(Math.sin(t*3)))+narr(840,t,"point"),top:sov(t,6,"which",420,"WHICH ONE GOT YOU?",96,"#ffd43b")+sfollow(t,6)})),
   ];
-  document.getElementById("s").innerHTML=run7(t,shots,hook7("THE STRONGEST PUNCH","IN THE OCEAN",RED),S(1)-.15);
+  srun(t,beats,["THE STRONGEST PUNCH","IN THE OCEAN","#ff8787"],XD);
 };
