@@ -7,10 +7,9 @@
   "privacy": "public"
  },
  "instagram": {
-  "ok": false,
-  "tries": 1,
-  "error": "Instagram processing failed: {'id': '17917355832373695', 'status': 'Error: Media upload has failed with error code 2207077', 'status_code': 'ERROR'}",
-  "at": "2026-12-27T15:10:20.865952+00:00"
+  "ok": true,
+  "at": "2026-12-27T15:12:20.753894+00:00",
+  "id": "18119585240186148"
  },
  "tiktok": {
   "ok": true,
