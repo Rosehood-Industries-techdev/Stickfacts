@@ -1,21 +1,26 @@
-// Weird Animal Fact #6: axolotl
-function axo(x,y,s,t,o){ o=o||{}; const leg=o.leg===undefined?1:o.leg, w=Math.sin(t*3)*6; let g=`<path d="M60 0 Q260 ${-20+w} 330 ${10+w} Q260 50 60 40Z" fill="#fcc2d7" ${P5}/>`;
-  g+=`<path d="M-40 40 L-60 ${40+90*leg} M80 40 L90 ${40+90*leg}" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><path d="M-30 40 L-10 130 M100 40 L120 130" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>`;
-  g+=`<ellipse cx="40" cy="10" rx="140" ry="55" fill="#fcc2d7" ${P5}/><ellipse cx="-110" cy="-10" rx="90" ry="70" fill="#fcc2d7" ${P5}/>`;
-  for(const sy of [-1,1]) for(let i=0;i<3;i++) g+=`<path d="M-120 ${-10+sy*40} q${-40+i*10} ${sy*(30+i*20)} ${-60+i*30} ${sy*(70+i*15)}" fill="none" stroke="#f06595" stroke-width="12" stroke-linecap="round"/>`;
-  g+=`<circle cx="-150" cy="-25" r="9" fill="${INK}"/><circle cx="-80" cy="-25" r="9" fill="${INK}"/><path d="M-150 15 Q-115 40 -80 15" fill="none" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>`;
-  if(o.heart) g+=`<path d="M20 0 c-20 -30 -60 -5 -30 25 l30 25 l30 -25 c30 -30 -10 -55 -30 -25Z" fill="${RED}" stroke="${INK}" stroke-width="4" opacity="${.6+.4*Math.sin(t*8)}"/>`;
-  return g5(x,y,s,0,g); }
+// Weird Animal Fact #6: axolotl — SHADED STYLE (2026-12-27 remake)
+const XD=`<radialGradient id="axog" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#fff0f6"/><stop offset=".5" stop-color="#faa2c1"/><stop offset="1" stop-color="#d6336c"/></radialGradient><radialGradient id="gillg" cx=".3" cy=".3" r=".9"><stop offset="0" stop-color="#ffdeeb"/><stop offset="1" stop-color="#c2255c"/></radialGradient><radialGradient id="brain" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffdeeb"/><stop offset="1" stop-color="#e64980"/></radialGradient>`;
+function saxo(x,y,s,t,o){ o=o||{}; const lg=o.leg===undefined?1:o.leg; let g=`<ellipse cx="0" cy="110" rx="260" ry="26" fill="#000" opacity=".25" filter="url(#blur)"/>`;
+  g+=`<path d="M120 0 Q260 -30 330 ${20+Math.sin(t*3)*20} Q260 40 120 50Z" fill="url(#axog)" stroke="${OL}" stroke-width="7"/>`;
+  for(const [lx,k] of [[-80,1],[100,lg]]){ g+=`<path d="M${lx} 40 L${lx-20} ${40+80*k}" stroke="${OL}" stroke-width="30" stroke-linecap="round"/><path d="M${lx} 40 L${lx-20} ${40+80*k}" stroke="#faa2c1" stroke-width="18" stroke-linecap="round"/>`; if(lx===100&&k<1&&k>0) g+=`<circle cx="${lx-20}" cy="${40+80*k}" r="${16}" fill="#fff3bf" opacity="${.5+.5*Math.sin(t*10)}"/>`; }
+  g+=`<ellipse cx="20" cy="10" rx="170" ry="70" fill="url(#axog)" stroke="${OL}" stroke-width="8"/>`;
+  g+=`<ellipse cx="-150" cy="-20" rx="110" ry="90" fill="url(#axog)" stroke="${OL}" stroke-width="8"/>`;
+  for(const [a,l] of [[-150,1],[-120,1.15],[-90,1]]){ for(const sd of [-1,1]){ const ang=(sd<0?a:180-a)+Math.sin(t*3+a)*6; const ex=-150+Math.cos(ang*Math.PI/180)*170*l*1.05, ey=-20+Math.sin(ang*Math.PI/180)*170*l*1.05; g+=`<path d="M-150 -40 Q${(-150+ex)/2} ${(-40+ey)/2-20} ${ex} ${ey}" stroke="${OL}" stroke-width="26" stroke-linecap="round" fill="none"/><path d="M-150 -40 Q${(-150+ex)/2} ${(-40+ey)/2-20} ${ex} ${ey}" stroke="url(#gillg)" stroke-width="15" stroke-linecap="round" fill="none"/>`; } }
+  g+=`<ellipse cx="-150" cy="-20" rx="106" ry="86" fill="url(#axog)"/><circle cx="-195" cy="-35" r="12" fill="${OL}"/><circle cx="-105" cy="-35" r="12" fill="${OL}"/><circle cx="-191" cy="-39" r="4" fill="#fff"/><circle cx="-101" cy="-39" r="4" fill="#fff"/><path d="M-205 10 Q-150 45 -95 10" stroke="${OL}" stroke-width="7" fill="none"/><ellipse cx="-190" cy="-75" rx="26" ry="14" fill="#fff" opacity=".8"/>`;
+  return tr(x,y,s,0,g); }
+function organ(x,y,s,kind,k){ const inner=kind==="heart"?`<path d="M0 60 C-140 -30 -95 -150 0 -90 C95 -150 140 -30 0 60Z" fill="url(#heartg)" stroke="${OL}" stroke-width="8"/>`:kind==="brain"?`<path d="M-90 20 Q-110 -60 -40 -80 Q0 -110 40 -80 Q110 -60 90 20 Q60 60 0 50 Q-60 60 -90 20Z" fill="url(#brain)" stroke="${OL}" stroke-width="8"/><path d="M-50 -40 q20 20 0 40 M0 -70 q-15 30 5 60 M50 -40 q-20 20 0 40" stroke="#a61e4d" stroke-width="6" fill="none"/>`:`<rect x="-24" y="-110" width="48" height="220" rx="20" fill="#fff9db" stroke="${OL}" stroke-width="8"/>`+[0,1,2,3].map(i=>`<path d="M-24 ${-70+i*50} L24 ${-70+i*50}" stroke="${OL}" stroke-width="5"/>`).join("");
+  return pop5(x,y,k,tr(x,y,s,0,inner+`<circle cx="60" cy="-70" r="30" fill="#40c057" stroke="${OL}" stroke-width="5"/><path d="M45 -70 l10 10 l20 -22" stroke="#fff" stroke-width="7" fill="none"/>`)); }
+function aztec(x,y,s){ return tr(x,y,s,0,`<rect x="-150" y="-150" width="300" height="300" rx="20" fill="#e9b949" stroke="${OL}" stroke-width="9"/><rect x="-120" y="-120" width="240" height="240" rx="10" fill="none" stroke="#a6590f" stroke-width="8"/><path d="M-60 -40 L0 -90 L60 -40 L60 60 L-60 60Z" fill="none" stroke="#a6590f" stroke-width="10"/><circle cx="-20" cy="0" r="10" fill="#a6590f"/><circle cx="20" cy="0" r="10" fill="#a6590f"/>`); }
+function fishtank(x,y,s,t){ return tr(x,y,s,0,`<rect x="-200" y="-150" width="400" height="300" rx="14" fill="#99e9f2" fill-opacity=".6" stroke="${OL}" stroke-width="9"/><path d="M-200 100 L200 100 L200 150 L-200 150Z" fill="url(#sand)"/>`+saxo(0,40,.35,t)); }
 window.render=function(t){
-  const tank="#3bc9db";
-  const shots=[
-  beat(0,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t),scr:ov0(t,0,"anything",1500,"REGROWS ANYTHING",100,"#fff")}),{z:1.12}),
-  beat(1,"none",(t)=>{ const gb=WF(1,"grows"); return {m:water(t,"#1098ad")+axo(560,1260,1.4,t,{leg:t<WF(1,"leg")?1:t<gb?0:clamp((t-gb)*.8)}),scr:numSlam(t,1)+ov(t,1,"leg",430,"LOST A LEG?",96,"#fff")+ovc(t,1,"no",560,"GROWS BACK · NO SCAR",64,INK,Y)}; }),
-  beat(2,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.4,t,{heart:t>WF(2,"heart")}),scr:numSlam(t,2)+ov(t,2,"heart",430,"HEART",96,RED)+ov(t,2,"spinal",540,"SPINAL CORD",86,"#fff")+ov(t,2,"brain",650,"BRAIN!",110,Y)})),
-  beat(3,"none",(t)=>({m:water(t,"#1098ad")+axo(560,1260,1.5,t),scr:numSlam(t,3)+ov(t,3,"baby",430,"A BABY FOREVER",96,"#fff")+ovc(t,3,"gills",560,"THE FRILLS = GILLS",66,INK,Y)}),{dz:.25}),
-  beat(4,"savanna",(t)=>({m:axo(540,1250,1,t)+g5(540,900,1,0,`<path d="M-150 60 L-120 -60 L0 -100 L120 -60 L150 60Z" fill="#e8590c" opacity=".25" ${P5}/>`),scr:numSlam(t,4)+ov(t,4,"xolotl",430,"NAMED AFTER XOLOTL",80,INK)+ovc(t,4,"god",560,"AN AZTEC GOD",72,INK,Y)})),
-  beat(5,"none",(t)=>{ const ce=WF(5,"critically"); return {m:`<rect x="-400" y="-400" width="1880" height="2720" fill="${t>ce?"#868e96":"#e3fafc"}"/>`+axo(560,1260,1.1,t)+(t<ce?[0,1,2,3].map(i=>axo(200+i*230,1500,.3,t+i)).join(""):""),scr:numSlam(t,5)+ov(t,5,"millions",430,"MILLIONS IN TANKS...",80,INK)+ovc(t,5,"critically",560,"WILD: CRITICALLY ENDANGERED",54,"#fff",RED)}; }),
-  beat(6,"day",(t)=>({m:axo(380,1100,.6,t)+who(840,t,"narrator",poseAt6(t,[[0,"point"],[WF(6,"follow"),"pointUp"]])),scr:ov(t,6,"which",430,"WHICH ONE GOT YOU?",84,RED)+followSign(t,6)}),{z:1.15}),
+  const beats=[
+  sbeat(0,(t)=>({w:sea(t)+saxo(560,1180,1.45,t,{leg:.4+.6*Math.abs(Math.sin(t*2))}),top:sov0(t,1500,"REGROWS ANYTHING",110,"#fff")}),{z:1.02}),
+  sbeat(1,(t)=>{ const b=WF(1,"grows"); return {w:sea(t)+saxo(560,1150,1.3,t,{leg:clamp((t-b)/1.2)}),top:snum(t,1)+sov(t,1,"leg",560,"LOSE A LEG?",110,"#fff")+sov(t,1,"grows",1500,"IT GROWS BACK!",116,"#8ce99a")+sov(t,1,"scar",1600,"",1)}; }),
+  sbeat(2,(t)=>{ const h=WF(2,"heart"), sp=WF(2,"spinal"), br=WF(2,"brain"); return {w:sea(t)+organ(260,1000,.9,"heart",vis(t,h))+organ(540,1000,.9,"spine",vis(t,sp))+organ(820,1000,.9,"brain",vis(t,br))+saxo(560,1350,.7,t),top:snum(t,2)+sov(t,2,"repair",560,"EVEN THESE!",120,"#ffd43b")}; }),
+  sbeat(3,(t)=>{ const gi=WF(3,"gills"); return {w:sea(t)+saxo(560,1150,1.5,t),top:snum(t,3)+sov(t,3,"baby",560,"A BABY FOREVER",110,"#fff")+sov(t,3,"gills",1500,"THOSE FRILLS = GILLS",92,"#ff8787")}; }),
+  sbeat(4,(t)=>{ const x=WF(4,"xolotl"); return {w:savanna(t)+pop5(360,1050,vis(t,x),aztec(360,1050,1))+saxo(800,1220,.7,t),top:snum(t,4)+sov(t,4,"xolotl",560,"NAMED AFTER XOLOTL",92,"#ffd43b")+sov(t,4,"aztec",1500,"AN AZTEC GOD",116,"#fff")}; }),
+  sbeat(5,(t)=>{ const w=WF(5,"wild"); return {w:room(t)+fishtank(320,1050,.9,t)+fishtank(780,1050,.9,t)+(t>w?scep(540,t,"face",{face:"shock",s:.8}):""),top:snum(t,5)+sov(t,5,"millions",560,"MILLIONS IN TANKS...",92,"#fff")+sov(t,5,"critically",1500,"ENDANGERED IN THE WILD",88,"#ff8787")}; }),
+  sbeat(6,(t)=>({w:sea(t)+saxo(380,1050,.6,t)+narr(840,t,"point"),top:sov(t,6,"which",420,"WHICH ONE GOT YOU?",96,"#ffd43b")+sfollow(t,6)})),
   ];
-  document.getElementById("s").innerHTML=run7(t,shots,hook7("THIS ANIMAL REGROWS","ALMOST ANYTHING",PUR),S(1)-.15);
+  srun(t,beats,["THIS ANIMAL REGROWS","ALMOST ANYTHING","#faa2c1"],XD);
 };

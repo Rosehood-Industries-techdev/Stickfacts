@@ -1,0 +1,37 @@
+{
+ "mood": "upbeat",
+ "seed": 11,
+ "music_vol": 0.11,
+ "lines": [
+  {
+   "say": "Pack your bags... we're flying to meet the tiniest engine on Earth: the hummingbird!",
+   "cap": "Pack your bags... we're flying to meet the *tiniest* engine on Earth: the hummingbird!",
+   "pause": 0.12
+  },
+  {
+   "say": "Number one: its heart can beat over twelve hundred times a minute.",
+   "cap": "Number one: its heart can beat over *twelve hundred* times a minute.",
+   "pause": 0.12
+  },
+  {
+   "say": "Number two: its wings flap around fifty times every second.",
+   "cap": "Number two: its wings flap around *fifty* times every second.",
+   "pause": 0.12
+  },
+  {
+   "say": "Number three: it's one of the only birds that can fly backwards.",
+   "cap": "Number three: it's one of the only birds that can fly *backwards*.",
+   "pause": 0.12
+  },
+  {
+   "say": "And at night, it drops into a deep sleep called torpor, and its heart slows right down to save energy.",
+   "cap": "And at night, it drops into a deep sleep called *torpor*, and its heart slows right down to save energy.",
+   "pause": 0.12
+  },
+  {
+   "say": "Which fact got you? Follow for a weird animal fact every day!",
+   "cap": "Which fact got you? *Follow* for a weird animal fact every day!",
+   "pause": 0.12
+  }
+ ]
+}
