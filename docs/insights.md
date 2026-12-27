@@ -70,3 +70,5 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - Same pattern as the 19-20 Dec stall (YouTube only, TikTok fine), which cleared by itself after ~1.5 days. This one is 3+ days and overlaps Christmas.
 - Not the cause: the "#shorts" title tag (24 Dec still had it), the uploader (manual upload was no better last time), voice D (stall began 24 Dec, voice D from 25 Dec).
 - Possible: low "stayed to watch" on 24 Dec Shorts making YouTube stop testing new ones; two off-topic Hamlet episodes posted to the channel on 25 Dec. Need the owner's Studio "Viewed vs swiped away" numbers to tell.
+- Owner's Studio screenshot (27 Dec, channel, last 28 days): 40.9% stayed to watch, 59.1% swiped away. Views chart: peaks ~2.7K/day (21 Dec) and ~2K (22-23 Dec), then near 0 from 24 Dec. Top Shorts: Octopus 1.2K, 1% Better 1.1K, Owls 1.0K.
+- Checked first frames of 21-26 Dec Shorts: voice starts within 0.3 s, hook text is up in frame 1, so nothing obviously worse in the newer openings. The opening picture is fairly still for the first second, though.
