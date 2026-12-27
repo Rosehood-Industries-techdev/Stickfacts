@@ -47,3 +47,8 @@
 | 2026-12-31 | 2026-12-31-mid-habit-stack (useful) | habit stacking for New Year's resolutions |
 | 2026-12-31 | 2026-12-31-pm-new-year (geography) | New Year spans ~26 h: Kiribati Line Islands first (UTC+14), American Samoa among last inhabited, Baker Island last (UTC-12) |
 | 2026-12-26 | long-2026-12-26-weird-animals (16:9 long-form) | 25 weird animal facts (octopus hearts, wombat cubes, otters holding hands, koala prints, flamingo colour, butterfly feet, sloth breath, shrimp heart, hummingbirds backwards, elephants can't jump, cats no sweet taste, owl eyes, sea stars, giraffe tongue, horned lizard blood, pufferfish sand art, immortal jellyfish, Greenland shark, waggle dance, gentoo pebbles, dolphin names, woodpecker tongue, cow friends, mantis shrimp, tardigrades) |
+| 2027-01-01 | 2027-01-01-am-hummingbird (Weird Animal Fact #8, shaded, map-trip opener) | heart 1,200+ bpm, ~50 wingbeats/s, flies backwards, torpor at night |
+| 2027-01-01 | 2027-01-01-mid-50-30-20 (useful, shaded) | 50/30/20 budget rule: needs, wants, savings/debt; adjust to your life |
+| 2027-01-01 | 2027-01-01-pm-janus (history, shaded) | January named after Janus, Roman two-faced god of beginnings and doorways |
+
+Note 2026-12-27: all Shorts from 27 Dec mid through 1 Jan were remade in the shaded style (docs/shaded-style-rulebook.md); the old v6 scenes are kept as body_v6.js in each folder.

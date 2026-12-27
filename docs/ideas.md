@@ -97,7 +97,7 @@ From Friday 25 Dec, at least one of the 2 daily "wow" Shorts is a weird animal f
 - ~~Platypuses glow blue-green under UV light (2020 study).~~ (made 25 Dec as Weird Animal Fact #1)
 - Elephants are the only mammal that can't jump.
 - Giraffes have 7 neck bones, the same number as us.
-- Hummingbirds can fly backwards.
+- ~~Hummingbirds can fly backwards.~~ (used 2027-01-01)
 - Tardigrades survived 10 days in open space (2007 FOTON-M3 test).
 - Sloths can hold their breath for about 40 minutes.
 - Honeybees dance to tell each other where the food is.
