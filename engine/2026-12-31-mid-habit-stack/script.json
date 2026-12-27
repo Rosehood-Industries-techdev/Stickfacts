@@ -24,6 +24,11 @@
    "pause": 0.12
   },
   {
+   "say": "Or, look out for Nexus: one app for it all, coming to the Play Store in 2027!",
+   "cap": "Or, look out for *Nexus*: one app for it all, coming to the Play Store in 2027!",
+   "pause": 0.12
+  },
+  {
    "say": "What will you stack first? Follow for a smart fact every day!",
    "cap": "What will you stack first? Follow for a smart fact every day!"
   }
