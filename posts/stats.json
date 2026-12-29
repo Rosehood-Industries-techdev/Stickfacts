@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:40:12.289027+00:00",
+ "updated": "2026-12-29T09:30:21.313212+00:00",
  "videos": [
   {
    "post": "2026-12-17-pm-sea-otters",
@@ -239,7 +239,7 @@
    "youtube_id": "g4kOmXEPkAo",
    "instagram_id": "18047182628894208",
    "youtube": {
-    "viewCount": 756,
+    "viewCount": 757,
     "likeCount": 9,
     "favoriteCount": 0,
     "commentCount": 0
@@ -290,7 +290,7 @@
    "youtube_id": "qUEjh-9-zjE",
    "instagram_id": "17986629204004445",
    "youtube": {
-    "viewCount": 768,
+    "viewCount": 770,
     "likeCount": 8,
     "favoriteCount": 0,
     "commentCount": 0
@@ -477,7 +477,7 @@
    "youtube_id": "um4zrqEzWXU",
    "instagram_id": "17982384491932471",
    "youtube": {
-    "viewCount": 79,
+    "viewCount": 85,
     "likeCount": 2,
     "favoriteCount": 0,
     "commentCount": 0
@@ -528,7 +528,7 @@
    "youtube_id": "iDNoAPz6ZCg",
    "instagram_id": "18221669428362660",
    "youtube": {
-    "viewCount": 9,
+    "viewCount": 10,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -546,6 +546,40 @@
    "instagram_id": "18136170749506784",
    "youtube": {
     "viewCount": 42,
+    "likeCount": 0,
+    "favoriteCount": 0,
+    "commentCount": 0
+   },
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0
+   }
+  },
+  {
+   "post": "2026-12-29-am-crows",
+   "slot": "am03",
+   "time": "2026-12-29T03:35:00Z",
+   "youtube_id": "CWXBln6Btc4",
+   "instagram_id": "17971828775980349",
+   "youtube": {
+    "viewCount": 11,
+    "likeCount": 0,
+    "favoriteCount": 0,
+    "commentCount": 0
+   },
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0
+   }
+  },
+  {
+   "post": "2026-12-29-mid-burns",
+   "slot": "mid09",
+   "time": "2026-12-29T09:05:00Z",
+   "youtube_id": "qP3Gnu_GNi8",
+   "instagram_id": "18138772303686484",
+   "youtube": {
+    "viewCount": 0,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -600,6 +634,24 @@
  ],
  "youtube_all": [
   {
+   "youtube_id": "qP3Gnu_GNi8",
+   "title": "Burned Yourself? Do This, Not Ice",
+   "published": "2026-12-29T09:30:38Z",
+   "viewCount": 0,
+   "likeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
+  {
+   "youtube_id": "CWXBln6Btc4",
+   "title": "Crows Never Forget Your Face",
+   "published": "2026-12-29T04:00:44Z",
+   "viewCount": 11,
+   "likeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
+  {
    "youtube_id": "YyUTmPZouLM",
    "title": "These Trees Warn Each Other When Giraffes Attack",
    "published": "2026-12-28T14:35:41Z",
@@ -612,7 +664,7 @@
    "youtube_id": "iDNoAPz6ZCg",
    "title": "The 2-Minute Rule Kills Procrastination",
    "published": "2026-12-28T09:05:54Z",
-   "viewCount": 9,
+   "viewCount": 10,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -639,7 +691,7 @@
    "youtube_id": "um4zrqEzWXU",
    "title": "Why Your Nose Runs When You Cry",
    "published": "2026-12-27T09:41:05Z",
-   "viewCount": 79,
+   "viewCount": 85,
    "likeCount": 2,
    "favoriteCount": 0,
    "commentCount": 0
@@ -756,7 +808,7 @@
    "youtube_id": "qUEjh-9-zjE",
    "title": "Ancient Egyptians Called Cats \"Miu\" \ud83d\udc31 #shorts",
    "published": "2026-12-23T14:35:47Z",
-   "viewCount": 768,
+   "viewCount": 770,
    "likeCount": 8,
    "favoriteCount": 0,
    "commentCount": 0
@@ -783,7 +835,7 @@
    "youtube_id": "g4kOmXEPkAo",
    "title": "Who Took the First Pee on the Moon? \ud83c\udf15 #shorts",
    "published": "2026-12-22T14:05:40Z",
-   "viewCount": 756,
+   "viewCount": 757,
    "likeCount": 9,
    "favoriteCount": 0,
    "commentCount": 0
@@ -944,48 +996,57 @@
  ],
  "tiktok_recent": [
   {
+   "title": "Crows remember faces for years, teach each other who to hate, make tools, hold '",
+   "view_count": 27,
+   "comment_count": 0,
+   "id": "7724590158447856904",
+   "like_count": 0,
+   "share_count": 0,
+   "created": "2026-12-29T05:15:15+00:00"
+  },
+  {
+   "comment_count": 0,
    "id": "7724366265078385927",
-   "like_count": 10,
+   "like_count": 11,
    "share_count": 0,
    "title": "Acacias make their leaves bitter when a giraffe eats them, and send a warning ga",
    "view_count": 376,
-   "comment_count": 0,
    "created": "2026-12-28T14:46:18+00:00"
   },
   {
-   "comment_count": 0,
-   "id": "7724291148130422023",
    "like_count": 16,
    "share_count": 2,
    "title": "If it takes less than 2 minutes, do it now. Tiny jobs pile up into a mountain th",
-   "view_count": 367,
+   "view_count": 368,
+   "comment_count": 0,
+   "id": "7724291148130422023",
    "created": "2026-12-28T09:54:54+00:00"
   },
   {
-   "like_count": 17,
    "share_count": 0,
    "title": "The mantis shrimp punches at ~80 km/h, makes the water 'boil', cracks aquarium g",
    "view_count": 369,
    "comment_count": 0,
    "id": "7724204440135208210",
+   "like_count": 17,
    "created": "2026-12-28T04:18:37+00:00"
   },
   {
-   "id": "7724007463778831668",
-   "like_count": 6,
-   "share_count": 0,
    "title": "Two Nobel Prizes in two different sciences, years of work with radium, and her n",
    "view_count": 345,
    "comment_count": 0,
+   "id": "7724007463778831668",
+   "like_count": 6,
+   "share_count": 0,
    "created": "2026-12-27T15:34:04+00:00"
   },
   {
-   "comment_count": 0,
    "id": "7723933395234868498",
    "like_count": 9,
    "share_count": 0,
    "title": "Tears drain through tiny holes in your eyelids, down a duct, straight into your ",
    "view_count": 351,
+   "comment_count": 0,
    "created": "2026-12-27T10:46:33+00:00"
   },
   {
@@ -1016,66 +1077,66 @@
    "created": "2026-12-26T11:22:34+00:00"
   },
   {
-   "id": "7723458003776703762",
-   "like_count": 5,
-   "share_count": 1,
    "title": "",
    "view_count": 326,
    "comment_count": 0,
+   "id": "7723458003776703762",
+   "like_count": 5,
+   "share_count": 1,
    "created": "2026-12-26T04:01:48+00:00"
   },
   {
+   "id": "7723261499946552584",
    "like_count": 10,
    "share_count": 0,
    "title": "April 1973: the engineer behind the first handheld mobile phone made the first c",
    "view_count": 418,
    "comment_count": 0,
-   "id": "7723261499946552584",
    "created": "2026-12-25T15:19:35+00:00"
   },
   {
-   "comment_count": 0,
-   "id": "7723174092693769480",
-   "like_count": 5,
    "share_count": 0,
    "title": "Free trials quietly turn into payments when you forget to cancel. Set a reminder",
    "view_count": 294,
+   "comment_count": 0,
+   "id": "7723174092693769480",
+   "like_count": 5,
    "created": "2026-12-25T09:40:09+00:00"
   },
   {
+   "share_count": 0,
    "title": "A mammal that lays eggs, sweats milk, has no stomach, packs venom... and glows u",
    "view_count": 409,
    "comment_count": 0,
    "id": "7723120447759322386",
    "like_count": 33,
-   "share_count": 0,
    "created": "2026-12-25T06:11:56+00:00"
   },
   {
-   "view_count": 30,
-   "comment_count": 0,
    "id": "7722900360125500680",
    "like_count": 0,
    "share_count": 0,
    "title": "A 2003 study found the same Y-chromosome pattern in about 8% of men across the f",
+   "view_count": 30,
+   "comment_count": 0,
    "created": "2026-12-24T15:57:48+00:00"
   },
   {
-   "id": "7722828741474716946",
-   "like_count": 6,
    "share_count": 0,
    "title": "If an atom's nucleus were a marble, the whole atom would be roughly the size of ",
    "view_count": 389,
    "comment_count": 0,
+   "id": "7722828741474716946",
+   "like_count": 6,
    "created": "2026-12-24T11:19:57+00:00"
   },
   {
+   "title": "Every 20 minutes, look at something 20 feet (about 6 m) away for 20 seconds. Scr",
+   "view_count": 426,
    "comment_count": 0,
    "id": "7722721352993541383",
    "like_count": 16,
    "share_count": 0,
-   "title": "Every 20 minutes, look at something 20 feet (about 6 m) away for 20 seconds. Scr",
-   "view_count": 426,
    "created": "2026-12-24T04:23:21+00:00"
   },
   {
@@ -1097,31 +1158,22 @@
    "created": "2026-12-23T09:08:47+00:00"
   },
   {
+   "id": "7722338679368273160",
+   "like_count": 6,
    "share_count": 0,
    "title": "Want something you don't need? Wait 24 hours before buying it. The urge to buy r",
    "view_count": 141,
    "comment_count": 0,
-   "id": "7722338679368273160",
-   "like_count": 6,
    "created": "2026-12-23T03:38:16+00:00"
   },
   {
-   "comment_count": 0,
-   "id": "7722132462805060871",
    "like_count": 5,
    "share_count": 0,
    "title": "Neil Armstrong took the first step on the Moon, and Buzz Aldrin has said he took",
    "view_count": 124,
+   "comment_count": 0,
+   "id": "7722132462805060871",
    "created": "2026-12-22T14:18:13+00:00"
-  },
-  {
-   "share_count": 0,
-   "title": "The whole of Mars has been mapped at about 5 metres per pixel. Most of Earth's o",
-   "view_count": 153,
-   "comment_count": 1,
-   "id": "7722064533455637768",
-   "like_count": 5,
-   "created": "2026-12-22T09:54:38+00:00"
   }
  ]
 }
