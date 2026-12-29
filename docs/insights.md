@@ -72,3 +72,10 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - Possible: low "stayed to watch" on 24 Dec Shorts making YouTube stop testing new ones; two off-topic Hamlet episodes posted to the channel on 25 Dec. Need the owner's Studio "Viewed vs swiped away" numbers to tell.
 - Owner's Studio screenshot (27 Dec, channel, last 28 days): 40.9% stayed to watch, 59.1% swiped away. Views chart: peaks ~2.7K/day (21 Dec) and ~2K (22-23 Dec), then near 0 from 24 Dec. Top Shorts: Octopus 1.2K, 1% Better 1.1K, Owls 1.0K.
 - Checked first frames of 21-26 Dec Shorts: voice starts within 0.3 s, hook text is up in frame 1, so nothing obviously worse in the newer openings. The opening picture is fairly still for the first second, though.
+
+## 2026-12-29 TIME TEST (owner OK'd testing a fix for the YouTube stall)
+- Finding: nothing in the videos changed on 24 Dec when YT views dropped from 500-1,100 to 10-60 (same style, length 20-23 s, "#shorts" titles, hashtags; synthetic label was already off since 20 Dec). The one change that day: all 3 post slots moved ~30 min later (03:35/09:05/14:35 -> 04:05/09:35/15:05 UTC, then later still on 26-27 Dec).
+- Test: 29 Dec - 1 Jan go back to the exact 21-23 Dec slots, 03:35 / 09:05 / 14:35 UTC (05:35 / 11:05 / 16:35 owner time). Nothing else changes. 28 Dec already used these slots (mantis 86 views, best since the stall; 2-minute 8; acacia 38).
+- Baseline: 24-27 Dec, ~10-70 YT views per Short at about 1 day.
+- Judge on 2 Jan with YT views at 24 h and 48 h (+ owner's Studio "stayed to watch"). Keep the slots if clearly up (e.g. median > 150); otherwise the stall isn't timing, and the next test is the opener.
+- Caveat: few Shorts a day, so results are noisy; a single viral Short can skew it.
