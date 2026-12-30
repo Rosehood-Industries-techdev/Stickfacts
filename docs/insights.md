@@ -79,3 +79,4 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - Baseline: 24-27 Dec, ~10-70 YT views per Short at about 1 day.
 - Judge on 2 Jan with YT views at 24 h and 48 h (+ owner's Studio "stayed to watch"). Keep the slots if clearly up (e.g. median > 150); otherwise the stall isn't timing, and the next test is the opener.
 - Caveat: few Shorts a day, so results are noisy; a single viral Short can skew it.
+- Note 2026-12-30: 29 Dec crows (04:00) and burns (09:30) still went out at the OLD times, because the running poster job had read posts/ before the time change and only re-reads after its wait. Bananas (14:35) and everything from 30 Dec use the test slots. Leave crows/burns out of the time-test comparison. Lesson: a time change only takes effect for posts after the poster's current wait; to change an imminent post time, also restart the poster run.
