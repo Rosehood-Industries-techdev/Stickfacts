@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:40:13.600348+00:00",
+ "updated": "2026-12-31T09:05:20.709672+00:00",
  "videos": [
   {
    "post": "2026-12-17-pm-sea-otters",
@@ -239,7 +239,7 @@
    "youtube_id": "g4kOmXEPkAo",
    "instagram_id": "18047182628894208",
    "youtube": {
-    "viewCount": 759,
+    "viewCount": 761,
     "likeCount": 9,
     "favoriteCount": 0,
     "commentCount": 0
@@ -341,7 +341,7 @@
    "youtube_id": "ctM49EwoF7M",
    "instagram_id": "17982109587071198",
    "youtube": {
-    "viewCount": 10,
+    "viewCount": 11,
     "likeCount": 1,
     "favoriteCount": 0,
     "commentCount": 0
@@ -545,7 +545,7 @@
    "youtube_id": "YyUTmPZouLM",
    "instagram_id": "18136170749506784",
    "youtube": {
-    "viewCount": 53,
+    "viewCount": 55,
     "likeCount": 1,
     "favoriteCount": 0,
     "commentCount": 0
@@ -613,7 +613,7 @@
    "youtube_id": "crc5NnQDi50",
    "instagram_id": "18114974927205238",
    "youtube": {
-    "viewCount": 25,
+    "viewCount": 26,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -649,6 +649,40 @@
    "youtube": {
     "viewCount": 15,
     "likeCount": 1,
+    "favoriteCount": 0,
+    "commentCount": 0
+   },
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0
+   }
+  },
+  {
+   "post": "2026-12-31-am-tardigrade",
+   "slot": "am03",
+   "time": "2026-12-31T03:35:00Z",
+   "youtube_id": "RcGRxSN2ulI",
+   "instagram_id": "18135604417884804",
+   "youtube": {
+    "viewCount": 0,
+    "likeCount": 0,
+    "favoriteCount": 0,
+    "commentCount": 0
+   },
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0
+   }
+  },
+  {
+   "post": "2026-12-31-mid-habit-stack",
+   "slot": "mid09",
+   "time": "2026-12-31T09:05:00Z",
+   "youtube_id": "xHMSDLkOalE",
+   "instagram_id": "18100143545690676",
+   "youtube": {
+    "viewCount": 0,
+    "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
    },
@@ -702,6 +736,24 @@
  ],
  "youtube_all": [
   {
+   "youtube_id": "xHMSDLkOalE",
+   "title": "The Easiest Way to Keep Your New Year's Resolution",
+   "published": "2026-12-31T09:05:40Z",
+   "viewCount": 0,
+   "likeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
+  {
+   "youtube_id": "RcGRxSN2ulI",
+   "title": "This Tiny Animal Survived Space",
+   "published": "2026-12-31T03:35:51Z",
+   "viewCount": 0,
+   "likeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
+  {
    "youtube_id": "pOHaG9Gv58k",
    "title": "You Can't Hum With Your Nose Pinched",
    "published": "2026-12-30T14:35:40Z",
@@ -723,7 +775,7 @@
    "youtube_id": "crc5NnQDi50",
    "title": "This Animal Regrows Almost Anything",
    "published": "2026-12-30T03:35:45Z",
-   "viewCount": 25,
+   "viewCount": 26,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -759,7 +811,7 @@
    "youtube_id": "YyUTmPZouLM",
    "title": "These Trees Warn Each Other When Giraffes Attack",
    "published": "2026-12-28T14:35:41Z",
-   "viewCount": 53,
+   "viewCount": 55,
    "likeCount": 1,
    "favoriteCount": 0,
    "commentCount": 0
@@ -885,7 +937,7 @@
    "youtube_id": "ctM49EwoF7M",
    "title": "1 in 200 Men May Be Related to Genghis Khan #shorts",
    "published": "2026-12-24T15:05:47Z",
-   "viewCount": 10,
+   "viewCount": 11,
    "likeCount": 1,
    "favoriteCount": 0,
    "commentCount": 0
@@ -939,7 +991,7 @@
    "youtube_id": "g4kOmXEPkAo",
    "title": "Who Took the First Pee on the Moon? \ud83c\udf15 #shorts",
    "published": "2026-12-22T14:05:40Z",
-   "viewCount": 759,
+   "viewCount": 761,
    "likeCount": 9,
    "favoriteCount": 0,
    "commentCount": 0
@@ -1100,30 +1152,39 @@
  ],
  "tiktok_recent": [
   {
+   "like_count": 1,
+   "share_count": 0,
+   "title": "Tardigrades are half a millimetre long, survived 10 days outside a spacecraft, c",
+   "view_count": 93,
+   "comment_count": 0,
+   "id": "7725331346092068103",
+   "created": "2026-12-31T05:11:22+00:00"
+  },
+  {
+   "share_count": 0,
    "title": "Mouth closed, pinch your nose, hum. It stops, doesn't it? Humming pushes air out",
-   "view_count": 307,
+   "view_count": 348,
    "comment_count": 1,
    "id": "7725120787312545031",
-   "like_count": 8,
-   "share_count": 0,
+   "like_count": 11,
    "created": "2026-12-30T15:34:11+00:00"
   },
   {
-   "id": "7725045900292230407",
-   "like_count": 3,
+   "like_count": 4,
    "share_count": 0,
    "title": "Adult can't speak or cough: lean them forward, up to 5 back blows, then up to 5 ",
-   "view_count": 157,
+   "view_count": 189,
    "comment_count": 0,
+   "id": "7725045900292230407",
    "created": "2026-12-30T10:43:37+00:00"
   },
   {
-   "comment_count": 0,
    "id": "7724941048413605128",
    "like_count": 16,
    "share_count": 0,
    "title": "The axolotl regrows legs, parts of its heart, spinal cord and brain, stays a bab",
-   "view_count": 337,
+   "view_count": 338,
+   "comment_count": 0,
    "created": "2026-12-30T03:56:49+00:00"
   },
   {
@@ -1132,11 +1193,11 @@
    "like_count": 7,
    "share_count": 0,
    "title": "To a botanist, a berry grows from one flower with seeds inside. Bananas, grapes,",
-   "view_count": 365,
+   "view_count": 366,
    "created": "2026-12-29T16:05:06+00:00"
   },
   {
-   "view_count": 260,
+   "view_count": 262,
    "comment_count": 8,
    "id": "7724657207316466952",
    "like_count": 6,
@@ -1145,66 +1206,66 @@
    "created": "2026-12-29T09:35:29+00:00"
   },
   {
-   "id": "7724590158447856904",
-   "like_count": 0,
    "share_count": 0,
    "title": "Crows remember faces for years, teach each other who to hate, make tools, hold '",
    "view_count": 27,
    "comment_count": 0,
+   "id": "7724590158447856904",
+   "like_count": 0,
    "created": "2026-12-29T05:15:15+00:00"
   },
   {
+   "share_count": 0,
+   "title": "Acacias make their leaves bitter when a giraffe eats them, and send a warning ga",
    "view_count": 381,
    "comment_count": 0,
    "id": "7724366265078385927",
    "like_count": 11,
-   "share_count": 0,
-   "title": "Acacias make their leaves bitter when a giraffe eats them, and send a warning ga",
    "created": "2026-12-28T14:46:18+00:00"
   },
   {
    "like_count": 16,
    "share_count": 2,
    "title": "If it takes less than 2 minutes, do it now. Tiny jobs pile up into a mountain th",
-   "view_count": 376,
+   "view_count": 377,
    "comment_count": 0,
    "id": "7724291148130422023",
    "created": "2026-12-28T09:54:54+00:00"
   },
   {
-   "comment_count": 0,
-   "id": "7724204440135208210",
    "like_count": 17,
    "share_count": 0,
    "title": "The mantis shrimp punches at ~80 km/h, makes the water 'boil', cracks aquarium g",
    "view_count": 369,
+   "comment_count": 0,
+   "id": "7724204440135208210",
    "created": "2026-12-28T04:18:37+00:00"
   },
   {
-   "comment_count": 0,
-   "id": "7724007463778831668",
    "like_count": 6,
    "share_count": 0,
    "title": "Two Nobel Prizes in two different sciences, years of work with radium, and her n",
    "view_count": 425,
+   "comment_count": 0,
+   "id": "7724007463778831668",
    "created": "2026-12-27T15:34:04+00:00"
   },
   {
-   "view_count": 352,
-   "comment_count": 0,
    "id": "7723933395234868498",
    "like_count": 9,
    "share_count": 0,
    "title": "Tears drain through tiny holes in your eyelids, down a duct, straight into your ",
+   "view_count": 352,
+   "comment_count": 0,
    "created": "2026-12-27T10:46:33+00:00"
   },
   {
-   "title": "Greenland sharks may live around 400 years, grow 1 cm a year, become adults at ~",
-   "view_count": 396,
-   "comment_count": 0,
    "id": "7723831802095291656",
    "like_count": 12,
    "share_count": 0,
+   "title": "Greenland sharks may live around 400 years, grow 1 cm a year, become adults at ~",
+   "view_count": 396,
+   "comment_count": 0,
    "created": "2026-12-27T04:12:29+00:00"
   },
   {
@@ -1226,58 +1287,49 @@
    "created": "2026-12-26T11:22:34+00:00"
   },
   {
-   "id": "7723458003776703762",
-   "like_count": 5,
-   "share_count": 1,
    "title": "",
    "view_count": 326,
    "comment_count": 0,
+   "id": "7723458003776703762",
+   "like_count": 5,
+   "share_count": 1,
    "created": "2026-12-26T04:01:48+00:00"
   },
   {
-   "id": "7723261499946552584",
    "like_count": 10,
    "share_count": 0,
    "title": "April 1973: the engineer behind the first handheld mobile phone made the first c",
    "view_count": 419,
    "comment_count": 0,
+   "id": "7723261499946552584",
    "created": "2026-12-25T15:19:35+00:00"
   },
   {
+   "id": "7723174092693769480",
    "like_count": 5,
    "share_count": 0,
    "title": "Free trials quietly turn into payments when you forget to cancel. Set a reminder",
    "view_count": 294,
    "comment_count": 0,
-   "id": "7723174092693769480",
    "created": "2026-12-25T09:40:09+00:00"
   },
   {
+   "id": "7723120447759322386",
    "like_count": 33,
    "share_count": 0,
    "title": "A mammal that lays eggs, sweats milk, has no stomach, packs venom... and glows u",
-   "view_count": 410,
+   "view_count": 411,
    "comment_count": 0,
-   "id": "7723120447759322386",
    "created": "2026-12-25T06:11:56+00:00"
   },
   {
-   "title": "A 2003 study found the same Y-chromosome pattern in about 8% of men across the f",
    "view_count": 30,
    "comment_count": 0,
    "id": "7722900360125500680",
    "like_count": 0,
    "share_count": 0,
+   "title": "A 2003 study found the same Y-chromosome pattern in about 8% of men across the f",
    "created": "2026-12-24T15:57:48+00:00"
-  },
-  {
-   "share_count": 0,
-   "title": "If an atom's nucleus were a marble, the whole atom would be roughly the size of ",
-   "view_count": 389,
-   "comment_count": 0,
-   "id": "7722828741474716946",
-   "like_count": 6,
-   "created": "2026-12-24T11:19:57+00:00"
   }
  ]
 }
