@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:35:20.421715+00:00",
+ "updated": "2026-12-31T20:08:23.431711+00:00",
  "videos": [
   {
    "post": "2026-12-17-pm-sea-otters",
@@ -341,7 +341,7 @@
    "youtube_id": "ctM49EwoF7M",
    "instagram_id": "17982109587071198",
    "youtube": {
-    "viewCount": 12,
+    "viewCount": 13,
     "likeCount": 1,
     "favoriteCount": 0,
     "commentCount": 0
@@ -613,7 +613,7 @@
    "youtube_id": "crc5NnQDi50",
    "instagram_id": "18114974927205238",
    "youtube": {
-    "viewCount": 26,
+    "viewCount": 32,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -630,7 +630,7 @@
    "youtube_id": "EijZQNrlPt4",
    "instagram_id": "17952545097379247",
    "youtube": {
-    "viewCount": 11,
+    "viewCount": 13,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -647,7 +647,7 @@
    "youtube_id": "pOHaG9Gv58k",
    "instagram_id": "18132351832921006",
    "youtube": {
-    "viewCount": 15,
+    "viewCount": 17,
     "likeCount": 1,
     "favoriteCount": 0,
     "commentCount": 0
@@ -664,7 +664,7 @@
    "youtube_id": "RcGRxSN2ulI",
    "instagram_id": "18135604417884804",
    "youtube": {
-    "viewCount": 2,
+    "viewCount": 5,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -681,7 +681,7 @@
    "youtube_id": "xHMSDLkOalE",
    "instagram_id": "18100143545690676",
    "youtube": {
-    "viewCount": 2,
+    "viewCount": 8,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -698,7 +698,7 @@
    "youtube_id": "tQ9Wt1YOafk",
    "instagram_id": "18108333251048318",
    "youtube": {
-    "viewCount": 0,
+    "viewCount": 7,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -756,7 +756,7 @@
    "youtube_id": "tQ9Wt1YOafk",
    "title": "New Year Lasts 26 Hours",
    "published": "2026-12-31T14:35:41Z",
-   "viewCount": 0,
+   "viewCount": 7,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -765,7 +765,7 @@
    "youtube_id": "xHMSDLkOalE",
    "title": "The Easiest Way to Keep Your New Year's Resolution",
    "published": "2026-12-31T09:05:40Z",
-   "viewCount": 2,
+   "viewCount": 8,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -774,7 +774,7 @@
    "youtube_id": "RcGRxSN2ulI",
    "title": "This Tiny Animal Survived Space",
    "published": "2026-12-31T03:35:51Z",
-   "viewCount": 2,
+   "viewCount": 5,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -783,7 +783,7 @@
    "youtube_id": "pOHaG9Gv58k",
    "title": "You Can't Hum With Your Nose Pinched",
    "published": "2026-12-30T14:35:40Z",
-   "viewCount": 15,
+   "viewCount": 17,
    "likeCount": 1,
    "favoriteCount": 0,
    "commentCount": 0
@@ -792,7 +792,7 @@
    "youtube_id": "EijZQNrlPt4",
    "title": "Someone's Choking? Do This",
    "published": "2026-12-30T09:05:46Z",
-   "viewCount": 10,
+   "viewCount": 13,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -801,7 +801,7 @@
    "youtube_id": "crc5NnQDi50",
    "title": "This Animal Regrows Almost Anything",
    "published": "2026-12-30T03:35:45Z",
-   "viewCount": 26,
+   "viewCount": 32,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -963,7 +963,7 @@
    "youtube_id": "ctM49EwoF7M",
    "title": "1 in 200 Men May Be Related to Genghis Khan #shorts",
    "published": "2026-12-24T15:05:47Z",
-   "viewCount": 12,
+   "viewCount": 13,
    "likeCount": 1,
    "favoriteCount": 0,
    "commentCount": 0
@@ -1178,75 +1178,84 @@
  ],
  "tiktok_recent": [
   {
+   "id": "7725514776020880658",
+   "like_count": 2,
+   "share_count": 0,
+   "title": "Kiribati's Line Islands hit midnight first, American Samoa is among the last inh",
+   "view_count": 74,
+   "comment_count": 0,
+   "created": "2026-12-31T17:03:10+00:00"
+  },
+  {
+   "title": "Habit stacking: tie the new habit to something you already do. After I pour my c",
+   "view_count": 102,
    "comment_count": 0,
    "id": "7725399031618358535",
    "like_count": 4,
    "share_count": 0,
-   "title": "Habit stacking: tie the new habit to something you already do. After I pour my c",
-   "view_count": 81,
    "created": "2026-12-31T09:34:11+00:00"
   },
   {
-   "view_count": 144,
-   "comment_count": 0,
    "id": "7725331346092068103",
    "like_count": 1,
    "share_count": 0,
    "title": "Tardigrades are half a millimetre long, survived 10 days outside a spacecraft, c",
+   "view_count": 166,
+   "comment_count": 0,
    "created": "2026-12-31T05:11:22+00:00"
   },
   {
+   "comment_count": 0,
    "id": "7725120787312545031",
    "like_count": 11,
    "share_count": 0,
    "title": "Mouth closed, pinch your nose, hum. It stops, doesn't it? Humming pushes air out",
    "view_count": 349,
-   "comment_count": 1,
    "created": "2026-12-30T15:34:11+00:00"
   },
   {
+   "id": "7725045900292230407",
+   "like_count": 6,
    "share_count": 0,
    "title": "Adult can't speak or cough: lean them forward, up to 5 back blows, then up to 5 ",
-   "view_count": 235,
+   "view_count": 247,
    "comment_count": 0,
-   "id": "7725045900292230407",
-   "like_count": 5,
    "created": "2026-12-30T10:43:37+00:00"
   },
   {
+   "view_count": 339,
+   "comment_count": 0,
    "id": "7724941048413605128",
    "like_count": 16,
    "share_count": 0,
    "title": "The axolotl regrows legs, parts of its heart, spinal cord and brain, stays a bab",
-   "view_count": 339,
-   "comment_count": 0,
    "created": "2026-12-30T03:56:49+00:00"
   },
   {
-   "comment_count": 0,
    "id": "7724757630966713618",
    "like_count": 7,
    "share_count": 0,
    "title": "To a botanist, a berry grows from one flower with seeds inside. Bananas, grapes,",
    "view_count": 366,
+   "comment_count": 0,
    "created": "2026-12-29T16:05:06+00:00"
   },
   {
-   "comment_count": 8,
    "id": "7724657207316466952",
-   "like_count": 6,
+   "like_count": 7,
    "share_count": 0,
    "title": "Cool running water for a full 20 minutes. No ice, butter or toothpaste. Rings of",
-   "view_count": 278,
+   "view_count": 293,
+   "comment_count": 8,
    "created": "2026-12-29T09:35:29+00:00"
   },
   {
+   "like_count": 0,
+   "share_count": 0,
    "title": "Crows remember faces for years, teach each other who to hate, make tools, hold '",
    "view_count": 27,
    "comment_count": 0,
    "id": "7724590158447856904",
-   "like_count": 0,
-   "share_count": 0,
    "created": "2026-12-29T05:15:15+00:00"
   },
   {
@@ -1268,39 +1277,39 @@
    "created": "2026-12-28T09:54:54+00:00"
   },
   {
+   "view_count": 369,
    "comment_count": 0,
    "id": "7724204440135208210",
    "like_count": 17,
    "share_count": 0,
    "title": "The mantis shrimp punches at ~80 km/h, makes the water 'boil', cracks aquarium g",
-   "view_count": 369,
    "created": "2026-12-28T04:18:37+00:00"
   },
   {
+   "id": "7724007463778831668",
+   "like_count": 6,
    "share_count": 0,
    "title": "Two Nobel Prizes in two different sciences, years of work with radium, and her n",
    "view_count": 425,
    "comment_count": 0,
-   "id": "7724007463778831668",
-   "like_count": 6,
    "created": "2026-12-27T15:34:04+00:00"
   },
   {
-   "id": "7723933395234868498",
-   "like_count": 9,
-   "share_count": 0,
    "title": "Tears drain through tiny holes in your eyelids, down a duct, straight into your ",
    "view_count": 353,
    "comment_count": 0,
+   "id": "7723933395234868498",
+   "like_count": 9,
+   "share_count": 0,
    "created": "2026-12-27T10:46:33+00:00"
   },
   {
-   "share_count": 0,
-   "title": "Greenland sharks may live around 400 years, grow 1 cm a year, become adults at ~",
    "view_count": 396,
    "comment_count": 0,
    "id": "7723831802095291656",
    "like_count": 12,
+   "share_count": 0,
+   "title": "Greenland sharks may live around 400 years, grow 1 cm a year, become adults at ~",
    "created": "2026-12-27T04:12:29+00:00"
   },
   {
@@ -1313,21 +1322,21 @@
    "created": "2026-12-26T15:24:03+00:00"
   },
   {
-   "id": "7723571581263383860",
-   "like_count": 16,
    "share_count": 0,
    "title": "Time it, clear the space, cushion the head. Don't hold them down, nothing in the",
    "view_count": 406,
    "comment_count": 0,
+   "id": "7723571581263383860",
+   "like_count": 16,
    "created": "2026-12-26T11:22:34+00:00"
   },
   {
+   "share_count": 1,
+   "title": "",
    "view_count": 327,
    "comment_count": 0,
    "id": "7723458003776703762",
-   "like_count": 5,
-   "share_count": 1,
-   "title": "",
+   "like_count": 6,
    "created": "2026-12-26T04:01:48+00:00"
   },
   {
@@ -1340,22 +1349,13 @@
    "created": "2026-12-25T15:19:35+00:00"
   },
   {
+   "comment_count": 0,
    "id": "7723174092693769480",
    "like_count": 5,
    "share_count": 0,
    "title": "Free trials quietly turn into payments when you forget to cancel. Set a reminder",
    "view_count": 294,
-   "comment_count": 0,
    "created": "2026-12-25T09:40:09+00:00"
-  },
-  {
-   "like_count": 33,
-   "share_count": 0,
-   "title": "A mammal that lays eggs, sweats milk, has no stomach, packs venom... and glows u",
-   "view_count": 411,
-   "comment_count": 0,
-   "id": "7723120447759322386",
-   "created": "2026-12-25T06:11:56+00:00"
   }
  ]
 }
