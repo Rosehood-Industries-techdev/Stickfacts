@@ -1,4 +1,5 @@
-// 50/30/20 budget rule — SHADED STYLE (2027-01-01). General guidance, not financial advice.
+// 50/30/20 budget rule — NEW RECIPE (owner 2027-01-01): calm frame 1, old voice, loop ending. General guidance, not financial advice.
+window.CALM=true;
 const XD=`<radialGradient id="pieN" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#1971c2"/></radialGradient><radialGradient id="pieW" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffd8a8"/><stop offset="1" stop-color="#e8590c"/></radialGradient><radialGradient id="pieS" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#b2f2bb"/><stop offset="1" stop-color="#2b8a3e"/></radialGradient><radialGradient id="pig" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#fff0f6"/><stop offset=".55" stop-color="#faa2c1"/><stop offset="1" stop-color="#d6336c"/></radialGradient>`;
 function slice(r,a0,a1,fill,pop){ const m=(a0+a1)/2*Math.PI/180, ox=Math.cos(m)*pop, oy=Math.sin(m)*pop; const p=a=>[ox+Math.cos(a*Math.PI/180)*r, oy+Math.sin(a*Math.PI/180)*r]; const [x0,y0]=p(a0),[x1,y1]=p(a1); return `<path d="M${ox} ${oy} L${x0} ${y0} A${r} ${r} 0 ${a1-a0>180?1:0} 1 ${x1} ${y1}Z" fill="${fill}" stroke="${OL}" stroke-width="9" stroke-linejoin="round"/>`; }
 function pie(x,y,s,kN,kW,kS,hi){ let g=`<ellipse cx="0" cy="250" rx="230" ry="30" fill="#000" opacity=".2" filter="url(#blur)"/>`;
@@ -16,12 +17,11 @@ function piggy(x,y,s,t,coin){ let g=`<ellipse cx="0" cy="130" rx="170" ry="22" f
   return tr(x,y,s,0,g); }
 window.render=function(t){
   const beats=[
-  sbeat(0,(t)=>({w:meadow(t)+pie(470,1060,1.25,clamp(t/.6),clamp((t-.6)/.5),clamp((t-1.1)/.5),-1)+narr(880,t,"point",{s:.9}),top:sov0(t,1500,"50 / 30 / 20",130,"#ffd43b")}),{z:1.02}),
-  sbeat(1,(t)=>{ const r=WF(1,"rent"), f=WF(1,"food"), b=WF(1,"bills"); return {w:room(t)+pie(540,900,.75,1,1,1,0)+pop5(250,1300,vis(t,r),house(240,1300,1.5))+pop5(540,1320,vis(t,f),basket(540,1320,1.5))+pop5(830,1300,vis(t,b),bill(840,1300,1.5)),top:sov(t,1,"needs",560,"50% NEEDS",130,"#74c0fc")}; }),
-  sbeat(2,(t)=>{ const f=WF(2,"fun"), tk=WF(2,"takeaways"); return {w:room(t)+pie(540,900,.75,1,1,1,1)+pop5(300,1310,vis(t,f),pad(300,1310,1.6))+pop5(780,1310,vis(t,tk),takeaway(790,1310,1.6)),top:sov(t,2,"wants",560,"30% WANTS",130,"#ffa94d")}; }),
-  sbeat(3,(t)=>{ const d=WF(3,"debt"); return {w:room(t)+pie(540,880,.7,1,1,1,2)+piggy(450,1340,1.15,t,true)+(t>d?big(850,1250,"DEBT ↓",70,"#8ce99a",vis(t,d)):""),top:sov(t,3,"savings",560,"20% SAVINGS",124,"#8ce99a")}; }),
-  sbeat(4,(t)=>({w:room(t)+pie(470,1000,1,1,1,1,-1)+tr(470,1000,1,Math.sin(t*2)*6,"")+scep(860,t,"think",{s:.85}),top:sov(t,4,"starting",560,"A STARTING POINT",104,"#fff")+sov(t,4,"adjust",1500,"ADJUST IT TO YOUR LIFE",88,"#ffd43b")})),
-  sbeat(5,(t)=>({w:meadow(t)+piggy(540,950,.55,t,true)+narr(300,t,"point")+scep(780,t,"up",{face:"shock"}),top:sov(t,5,"try",420,"WOULD YOU TRY IT?",100,"#ffd43b")+sov(t,5,"payday",1500,"SAVE THIS FOR PAYDAY",88,"#fff")+sfollow(t,5)})),
+  sbeat(0,(t)=>({w:meadow(t)+pie(470,1040,1.2,1,1,1,-1)+narr(880,t,"point",{s:.85})}),{z:1.0,dz:.05}),
+  sbeat(1,(t)=>{ const r=WF(1,"rent"), f=WF(1,"food"), b=WF(1,"bills"); return {w:room(t)+pie(540,880,.7,1,1,1,0)+pop5(250,1290,vis(t,r),house(240,1290,1.4))+pop5(540,1310,vis(t,f),basket(540,1310,1.4))+pop5(830,1290,vis(t,b),bill(840,1290,1.4))+(t<r?scep(830,t,"think",{s:.8})+narr(250,t,"point",{s:.8}):narr(120,t,"point",{s:.6})),top:sov(t,1,"needs",560,"50% NEEDS",130,"#74c0fc")}; }),
+  sbeat(2,(t)=>{ const f=WF(2,"fun"), tk=WF(2,"takeaways"); return {w:room(t)+pie(540,880,.7,1,1,1,1)+pop5(330,1300,vis(t,f),pad(330,1300,1.5))+pop5(760,1300,vis(t,tk),takeaway(770,1300,1.5))+narr(120,t,"point",{s:.6}),top:sov(t,2,"wants",560,"30% WANTS",130,"#ffa94d")}; }),
+  sbeat(3,(t)=>{ const d=WF(3,"debt"); return {w:room(t)+pie(540,860,.65,1,1,1,2)+piggy(500,1330,1.05,t,true)+narr(130,t,"point",{s:.6})+(t>d?big(870,1230,"DEBT ↓",70,"#8ce99a",vis(t,d)):""),top:sov(t,3,"savings",560,"20% PAYS YOU",124,"#8ce99a")}; }),
+  sbeat(4,(t)=>{ const k=ease(prog(t,WF(4,"whole")-.2,WF(4,"three")+.3)); return {w:meadow(t)+pie(lerp(540,470,k),lerp(900,1040,k),lerp(.8,1.2,k),1,1,1,-1)+narr(880,t,"point",{s:.85})+(k<.5?scep(200,t,"think",{s:.75}):""),top:sov(t,4,"starting",1500,"A STARTING POINT, NOT A LAW",76,"#fff")}; }),
   ];
-  srun(t,beats,["THE EASIEST","MONEY RULE EVER","#8ce99a"],XD);
+  srun(t,beats,["YOUR BUDGET","IN 3 NUMBERS?!","#8ce99a"],XD);
 };

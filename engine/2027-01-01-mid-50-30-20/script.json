@@ -1,37 +1,13 @@
 {
+ "cb": "turbo",
  "mood": "upbeat",
  "seed": 11,
- "music_vol": 0.11,
+ "music_vol": 0.1,
  "lines": [
-  {
-   "say": "Here's the easiest money rule ever: fifty, thirty, twenty.",
-   "cap": "Here's the easiest money rule ever: *fifty, thirty, twenty*.",
-   "pause": 0.12
-  },
-  {
-   "say": "Fifty percent of your pay goes on needs: rent, food and bills.",
-   "cap": "Fifty percent of your pay goes on *needs*: rent, food and bills.",
-   "pause": 0.12
-  },
-  {
-   "say": "Thirty percent goes on wants: fun, takeaways and hobbies.",
-   "cap": "Thirty percent goes on *wants*: fun, takeaways and hobbies.",
-   "pause": 0.12
-  },
-  {
-   "say": "And twenty percent goes to savings, or paying off debt.",
-   "cap": "And twenty percent goes to *savings*, or paying off debt.",
-   "pause": 0.12
-  },
-  {
-   "say": "It's a starting point, not a strict law, so adjust it to your life.",
-   "cap": "It's a starting point, not a strict law, so *adjust* it to your life.",
-   "pause": 0.12
-  },
-  {
-   "say": "Would you try it this year? Save this for payday, and follow for a useful fact every day!",
-   "cap": "Would you try it this year? Save this for payday, and *follow* for a useful fact every day!",
-   "pause": 0.12
-  }
+  {"say": "Your whole budget fits in three numbers.", "cap": "Your whole budget fits in *three* numbers."},
+  {"say": "Sounds too easy, right? Half your pay goes on needs: rent, food and bills.", "cap": "Sounds too easy, right? Half your pay goes on *needs*: rent, food and bills."},
+  {"say": "Thirty percent goes on wants: fun and takeaways.", "cap": "Thirty percent goes on *wants*: fun and takeaways."},
+  {"say": "And the last twenty percent pays you first: savings, or clearing debt.", "cap": "And the last twenty percent pays *you* first: savings, or clearing debt."},
+  {"say": "It's a starting point, not a law... but your whole budget still fits in three numbers.", "cap": "It's a starting point, not a law... but your whole budget still fits in *three* numbers."}
  ]
 }
