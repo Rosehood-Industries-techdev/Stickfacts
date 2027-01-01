@@ -19,7 +19,7 @@ if engine == "kokoro":
 voice, base = sc.get("kokoro_voice", "am_puck"), sc.get("speed", 1.1)
 if engine == "chatterbox": base = 1.0
 lang = "en-gb" if voice.startswith("b") else "en-us"
-audio, segs, t = [np.zeros(int(SR * .3), np.float32)], [], .3
+audio, segs, t = [np.zeros(int(SR * .05), np.float32)], [], .05   # voice starts at once (owner 2027-01-01: fix the YouTube swipe-away)
 for i, ln in enumerate(sc["lines"]):
     sp = base * (1.06 if i % 2 else 1.0) * ln.get("speedx", 1)   # small pace changes sound less robotic
     if engine == "kokoro":

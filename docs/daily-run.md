@@ -50,6 +50,12 @@ The channel owner asked for this: **make 3 new Shorts every day (early morning, 
   3. A recurring character things happen TO (Health Manager's unlucky hero). Ours: the sceptic with glasses is the unlucky one who tries everything.
   4. Body "Why..." questions do huge numbers ("Why does food go up your nose?"): use these as the useful/health slot.
   5. Daily, consistent volume; like rate 2-3% (ours ~1%), comments in the thousands come from dark or relatable takes.
+- **FAST FIX (owner 2027-01-01: "we need to improve and fast"; YouTube swipe-away is 59%, TikTok is fine)**, overrides older length/hook notes where they clash:
+  1. The voice starts at 0.05 s (tools/voice.py does it); no silent lead-in, no intro.
+  2. Line 1 is the hook, 8 words or fewer, a claim or question the viewer must see answered ("This animal can regrow its own brain."), never a greeting or a topic name. The big on-screen hook text says the same words as the voice.
+  3. Length 18-25 s: 4-5 lines, one idea, the strongest picture in frame 0, no wind-down; the last line loops back to the first.
+  4. Topics: at least 2 of 3 a day from what worked on YouTube (21-23 Dec, 1,000+ views: self-improvement with a number, surprising animal bodies, space/ocean scale), the third from the useful list.
+  5. Judge on YouTube views at 24 h against 24 Dec - 1 Jan (median ~35). Tell the owner after 3 days (by 5 Jan).
 - **LENGTH TEST: DONE, REVERTED (judged 2027-01-01)**: the 40-50 s weird-animal Shorts (25-31 Dec) were not clearly better than the 20-35 s ones (YouTube median about 41 vs 37 views, likes too few to compare; TikTok about the same). Per the owner's rule ("if it doesn't work revert"), every Short is 20-35 s again, weird-animal ones included (3 facts, not 5).
 - **HYPE STYLE (owner, 2026-12-24, from the platypus sample `engine/sample-hype-platypus/`, copy its `slam()`, `flash()`, `punch()` and `txt()` helpers)**: numbered facts slam in as a big red "#N" badge with a white flash and a punch zoom on the key words; big screen-space text for every fact (kept in the `scr` layer so the camera never crops it); bigger reactions from the sceptic; music mood "upbeat" at 0.11; the strangest picture in frame 0 and the end loops back to it.
 - **No AI backgrounds** any more (`tools/bg.py` is retired for videos): everything is drawn in SVG on paper.

@@ -87,3 +87,7 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - Likes: 0-2 per Short for both, too few to compare. TikTok: long 340-400, short 250-425, about the same.
 - Not "clearly better", so per the rule: revert. All Shorts 20-35 s from 2 Jan (the 1 Jan hummingbird is already 28.5 s).
 - Time test (03:35/09:05/14:35 from 29 Dec pm): 30 Dec 32/13/17 and 31 Dec 5/8/7 so far, no lift yet. Final call on 2 Jan.
+
+## 2027-01-01 FAST FIX (owner: "we need to improve and fast")
+- Voice starts at 0.05 s instead of 0.3 s (tools/voice.py); today's 50/30/20 and Janus were rebuilt with it.
+- New Shorts from 2 Jan: 8-word hook as line 1, 18-25 s, 4-5 lines, topics weighted to YT winners (see daily-run.md FAST FIX). Judge by 5 Jan on YT views at 24 h vs the 24 Dec - 1 Jan median (~35).
