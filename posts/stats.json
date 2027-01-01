@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:05:21.715372+00:00",
+ "updated": "2027-01-01T12:57:21.900512+00:00",
  "videos": [
   {
    "post": "2026-12-17-pm-sea-otters",
@@ -358,7 +358,7 @@
    "youtube_id": "BDKw0QeTpjg",
    "instagram_id": "17918877183561324",
    "youtube": {
-    "viewCount": 64,
+    "viewCount": 65,
     "likeCount": 1,
     "favoriteCount": 0,
     "commentCount": 0
@@ -698,7 +698,7 @@
    "youtube_id": "tQ9Wt1YOafk",
    "instagram_id": "18108333251048318",
    "youtube": {
-    "viewCount": 7,
+    "viewCount": 9,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -715,7 +715,7 @@
    "youtube_id": "8Dpty8jhS-M",
    "instagram_id": "17880623496660758",
    "youtube": {
-    "viewCount": 0,
+    "viewCount": 4,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
@@ -732,14 +732,14 @@
    "youtube_id": "LzAh9XdMXhw",
    "instagram_id": "17923331547558099",
    "youtube": {
-    "viewCount": 0,
+    "viewCount": 4,
     "likeCount": 0,
     "favoriteCount": 0,
     "commentCount": 0
    },
    "instagram": {
-    "like_count": 0,
-    "comments_count": 0
+    "like_count": 1,
+    "comments_count": 1
    }
   },
   {
@@ -783,6 +783,18 @@
     "favoriteCount": 0,
     "commentCount": 0
    }
+  },
+  {
+   "post": "sticktv-hamlet-ep02",
+   "slot": "sticktv-ep02",
+   "time": "2027-01-01T12:57:00Z",
+   "youtube_id": "7WgYOlRtI5Y",
+   "youtube": {
+    "viewCount": 0,
+    "likeCount": 0,
+    "favoriteCount": 0,
+    "commentCount": 0
+   }
   }
  ],
  "youtube_all": [
@@ -790,7 +802,7 @@
    "youtube_id": "LzAh9XdMXhw",
    "title": "Your Whole Budget in 3 NUMBERS",
    "published": "2027-01-01T09:05:43Z",
-   "viewCount": 0,
+   "viewCount": 4,
    "likeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -1230,12 +1242,12 @@
  ],
  "tiktok_recent": [
   {
-   "like_count": 5,
-   "share_count": 0,
-   "title": "One spin of Venus takes 243 Earth days, but one lap around the Sun takes only 22",
-   "view_count": 227,
+   "view_count": 426,
    "comment_count": 0,
    "id": "7725699696072887570",
+   "like_count": 10,
+   "share_count": 0,
+   "title": "One spin of Venus takes 243 Earth days, but one lap around the Sun takes only 22",
    "created": "2027-01-01T05:00:49+00:00"
   },
   {
@@ -1244,25 +1256,25 @@
    "like_count": 7,
    "share_count": 0,
    "title": "Kiribati's Line Islands hit midnight first, American Samoa is among the last inh",
-   "view_count": 216,
+   "view_count": 277,
    "created": "2026-12-31T17:03:10+00:00"
   },
   {
-   "view_count": 127,
+   "share_count": 0,
+   "title": "Habit stacking: tie the new habit to something you already do. After I pour my c",
+   "view_count": 144,
    "comment_count": 0,
    "id": "7725399031618358535",
    "like_count": 5,
-   "share_count": 0,
-   "title": "Habit stacking: tie the new habit to something you already do. After I pour my c",
    "created": "2026-12-31T09:34:11+00:00"
   },
   {
-   "like_count": 3,
    "share_count": 0,
    "title": "Tardigrades are half a millimetre long, survived 10 days outside a spacecraft, c",
-   "view_count": 192,
+   "view_count": 199,
    "comment_count": 0,
    "id": "7725331346092068103",
+   "like_count": 3,
    "created": "2026-12-31T05:11:22+00:00"
   },
   {
@@ -1284,111 +1296,111 @@
    "created": "2026-12-30T10:43:37+00:00"
   },
   {
-   "title": "The axolotl regrows legs, parts of its heart, spinal cord and brain, stays a bab",
-   "view_count": 339,
    "comment_count": 0,
    "id": "7724941048413605128",
    "like_count": 16,
    "share_count": 0,
+   "title": "The axolotl regrows legs, parts of its heart, spinal cord and brain, stays a bab",
+   "view_count": 339,
    "created": "2026-12-30T03:56:49+00:00"
   },
   {
+   "comment_count": 0,
+   "id": "7724757630966713618",
    "like_count": 7,
    "share_count": 0,
    "title": "To a botanist, a berry grows from one flower with seeds inside. Bananas, grapes,",
    "view_count": 367,
-   "comment_count": 0,
-   "id": "7724757630966713618",
    "created": "2026-12-29T16:05:06+00:00"
   },
   {
-   "comment_count": 8,
-   "id": "7724657207316466952",
    "like_count": 7,
    "share_count": 0,
    "title": "Cool running water for a full 20 minutes. No ice, butter or toothpaste. Rings of",
-   "view_count": 313,
+   "view_count": 315,
+   "comment_count": 8,
+   "id": "7724657207316466952",
    "created": "2026-12-29T09:35:29+00:00"
   },
   {
-   "view_count": 27,
-   "comment_count": 0,
-   "id": "7724590158447856904",
    "like_count": 0,
    "share_count": 0,
    "title": "Crows remember faces for years, teach each other who to hate, make tools, hold '",
+   "view_count": 27,
+   "comment_count": 0,
+   "id": "7724590158447856904",
    "created": "2026-12-29T05:15:15+00:00"
   },
   {
-   "view_count": 384,
    "comment_count": 0,
    "id": "7724366265078385927",
    "like_count": 11,
    "share_count": 0,
    "title": "Acacias make their leaves bitter when a giraffe eats them, and send a warning ga",
+   "view_count": 384,
    "created": "2026-12-28T14:46:18+00:00"
   },
   {
-   "title": "If it takes less than 2 minutes, do it now. Tiny jobs pile up into a mountain th",
-   "view_count": 383,
-   "comment_count": 0,
    "id": "7724291148130422023",
    "like_count": 16,
    "share_count": 2,
+   "title": "If it takes less than 2 minutes, do it now. Tiny jobs pile up into a mountain th",
+   "view_count": 383,
+   "comment_count": 0,
    "created": "2026-12-28T09:54:54+00:00"
   },
   {
-   "comment_count": 0,
-   "id": "7724204440135208210",
-   "like_count": 17,
    "share_count": 0,
    "title": "The mantis shrimp punches at ~80 km/h, makes the water 'boil', cracks aquarium g",
    "view_count": 369,
+   "comment_count": 0,
+   "id": "7724204440135208210",
+   "like_count": 17,
    "created": "2026-12-28T04:18:37+00:00"
   },
   {
-   "like_count": 6,
-   "share_count": 0,
-   "title": "Two Nobel Prizes in two different sciences, years of work with radium, and her n",
    "view_count": 425,
    "comment_count": 0,
    "id": "7724007463778831668",
+   "like_count": 6,
+   "share_count": 0,
+   "title": "Two Nobel Prizes in two different sciences, years of work with radium, and her n",
    "created": "2026-12-27T15:34:04+00:00"
   },
   {
-   "comment_count": 0,
    "id": "7723933395234868498",
    "like_count": 9,
    "share_count": 0,
    "title": "Tears drain through tiny holes in your eyelids, down a duct, straight into your ",
    "view_count": 353,
+   "comment_count": 0,
    "created": "2026-12-27T10:46:33+00:00"
   },
   {
+   "id": "7723831802095291656",
    "like_count": 12,
    "share_count": 0,
    "title": "Greenland sharks may live around 400 years, grow 1 cm a year, become adults at ~",
    "view_count": 396,
    "comment_count": 0,
-   "id": "7723831802095291656",
    "created": "2026-12-27T04:12:29+00:00"
   },
   {
-   "title": "Tom Holland co-founded an alcohol-free beer company. During reshoots, he noticed",
    "view_count": 403,
    "comment_count": 0,
    "id": "7723633822344039688",
    "like_count": 3,
    "share_count": 0,
+   "title": "Tom Holland co-founded an alcohol-free beer company. During reshoots, he noticed",
    "created": "2026-12-26T15:24:03+00:00"
   },
   {
-   "id": "7723571581263383860",
-   "like_count": 16,
    "share_count": 0,
    "title": "Time it, clear the space, cushion the head. Don't hold them down, nothing in the",
    "view_count": 406,
    "comment_count": 0,
+   "id": "7723571581263383860",
+   "like_count": 16,
    "created": "2026-12-26T11:22:34+00:00"
   },
   {
@@ -1401,12 +1413,12 @@
    "created": "2026-12-26T04:01:48+00:00"
   },
   {
+   "comment_count": 0,
    "id": "7723261499946552584",
    "like_count": 10,
    "share_count": 0,
    "title": "April 1973: the engineer behind the first handheld mobile phone made the first c",
    "view_count": 419,
-   "comment_count": 0,
    "created": "2026-12-25T15:19:35+00:00"
   }
  ]

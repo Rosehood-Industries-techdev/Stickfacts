@@ -1,0 +1,11 @@
+{
+ "youtube": {
+  "ok": true,
+  "at": "2027-01-01T12:57:21.900512+00:00",
+  "id": "7WgYOlRtI5Y",
+  "url": "https://youtube.com/watch?v=7WgYOlRtI5Y",
+  "privacy": "public",
+  "playlist": "failed: GET https://www.googleapis.com/youtube/v3/playlists -> HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissi",
+  "thumbnail": "set"
+ }
+}
