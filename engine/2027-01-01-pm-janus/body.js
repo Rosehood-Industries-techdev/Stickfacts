@@ -1,4 +1,5 @@
-// January & Janus — SHADED STYLE (2027-01-01)
+// January & Janus — NEW RECIPE (owner 2027-01-01): calm frame 1, dry voice D (comparison), loop ending.
+window.CALM=true;
 const XD=`<radialGradient id="stone" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#f8f9fa"/><stop offset=".6" stop-color="#ced4da"/><stop offset="1" stop-color="#868e96"/></radialGradient>`;
 function janus(x,y,s,t,o){ o=o||{}; const lk=o.look||0; let g=`<rect x="-150" y="230" width="300" height="200" rx="14" fill="url(#stone)" stroke="${OL}" stroke-width="9"/><rect x="-180" y="410" width="360" height="50" rx="10" fill="url(#stone)" stroke="${OL}" stroke-width="9"/>`;
   g+=`<path d="M-60 140 L-70 240 L70 240 L60 140Z" fill="url(#stone)" stroke="${OL}" stroke-width="8"/><ellipse cx="0" cy="0" rx="200" ry="175" fill="url(#stone)" stroke="${OL}" stroke-width="10"/>`;
@@ -11,11 +12,11 @@ function gate(x,y,s,t,open){ return tr(x,y,s,0,`<rect x="-260" y="-420" width="8
 function cal(x,y,s,lab,col,k){ return pop5(x,y,k,tr(x,y,s,0,`<rect x="-140" y="-150" width="280" height="300" rx="20" fill="#fff" stroke="${OL}" stroke-width="9"/><rect x="-140" y="-150" width="280" height="90" rx="20" fill="${col}" stroke="${OL}" stroke-width="9"/><text y="-88" text-anchor="middle" font-family="Marker" font-size="50" fill="#fff">${lab}</text><text y="90" text-anchor="middle" font-family="Marker" font-size="150" fill="${OL}">1</text>`)); }
 window.render=function(t){
   const beats=[
-  sbeat(0,(t)=>({w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,1000,1.2,t,{look:Math.sin(t*3)>0?1:-1}),top:sov0(t,1500,"TWO FACES!",130,"#ffd43b")}),{z:1.02}),
-  sbeat(1,(t)=>{ const d=WF(1,"doors"); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+gate(540,1350,1,t,clamp((t-d)/1.2))+janus(540,880,.6,t),top:sov(t,1,"roman",560,"ROMAN GOD OF",100,"#fff")+sov(t,1,"beginnings",1500,"BEGINNINGS + DOORS",96,"#ffd43b")}; }),
-  sbeat(2,(t)=>{ const f=WF(2,"forward"); const lk=t<f?-1:1; return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,1000,1.1,t,{look:lk})+big(240,1500,"PAST",76,"#d0bfff",vis(t,WF(2,"past")))+big(830,1500,"FUTURE",76,"#ffd43b",vis(t,f)),top:sov(t,2,"back",560,"BACK + FORWARD",110,"#fff")}; }),
-  sbeat(3,(t)=>{ const m=WF(3,"month"); return {w:room(t)+cal(540,1000,1.2,"JANUARY","#fa5252",vis(t,m))+janus(250,1250,.4,t,{look:Math.sin(t*4)>0?1:-1})+narr(860,t,"point",{s:.85}),top:sov(t,3,"first",560,"THE FIRST MONTH",110,"#fff")+sov(t,3,"same",1500,"BACK + FORWARD AT ONCE",84,"#ffd43b")}; }),
-  sbeat(4,(t)=>({w:meadow(t)+janus(540,820,.35,t,{look:1})+narr(300,t,"point")+scep(780,t,"think"),top:sov(t,4,"leaving",420,"WHAT ARE YOU LEAVING BEHIND?",72,"#ffd43b")+sfollow(t,4)})),
+  sbeat(0,(t)=>({w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(600,1000,1.05,t,{look:Math.sin(t*3)>0?1:-1})+narr(170,t,"point",{s:.7})}),{z:1.0,dz:.05}),
+  sbeat(1,(t)=>{ const d=WF(1,"doors"); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+gate(540,1350,1,t,clamp((t-d)/1.2))+janus(540,880,.6,t)+narr(150,t,"point",{s:.62})+(t<d?scep(900,t,"think",{s:.7}):""),top:sov(t,1,"roman",560,"ROMAN GOD OF DOORS",96,"#fff")}; }),
+  sbeat(2,(t)=>{ const f=WF(2,"forward"); const lk=t<f?-1:1; return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,980,1.05,t,{look:lk})+narr(130,t,"point",{s:.55})+big(300,1500,"PAST",76,"#d0bfff",vis(t,WF(2,"past")))+big(850,1500,"FUTURE",76,"#ffd43b",vis(t,WF(2,"future"))),top:sov(t,2,"back",560,"BACK + FORWARD",110,"#fff")}; }),
+  sbeat(3,(t)=>{ const m=WF(3,"first"); return {w:room(t)+cal(560,980,1.2,"JANUARY","#fa5252",vis(t,m))+janus(860,1330,.35,t,{look:Math.sin(t*4)>0?1:-1})+narr(170,t,"point",{s:.7}),top:sov(t,3,"first",560,"THE FIRST MONTH",110,"#fff")}; }),
+  sbeat(4,(t)=>{ const k=ease(prog(t,WF(4,"god")-.3,WF(4,"faces")+.3)); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+cal(560,1000,lerp(1,0.01,k),"JANUARY","#fa5252",1-k)+janus(600,1000,lerp(.3,1.05,k),t,{look:Math.sin(t*3)>0?1:-1})+narr(170,t,"point",{s:.7})}; }),
   ];
-  srun(t,beats,["JANUARY IS NAMED","AFTER TWO FACES","#ffd43b"],XD);
+  srun(t,beats,["JANUARY IS NAMED AFTER","A GOD WITH 2 FACES?!","#ffd43b"],XD);
 };

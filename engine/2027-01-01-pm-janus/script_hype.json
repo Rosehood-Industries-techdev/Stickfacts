@@ -1,0 +1,32 @@
+{
+ "mood": "upbeat",
+ "seed": 11,
+ "music_vol": 0.11,
+ "lines": [
+  {
+   "say": "January is named after a god with two faces.",
+   "cap": "January is named after a god with *two* faces.",
+   "pause": 0.12
+  },
+  {
+   "say": "Janus was the Roman god of beginnings, doors and gateways.",
+   "cap": "Janus was the Roman god of *beginnings*, doors and gateways.",
+   "pause": 0.12
+  },
+  {
+   "say": "One face looked back at the past... the other looked forward to the future.",
+   "cap": "One face looked *back* at the past... the other looked *forward* to the future.",
+   "pause": 0.12
+  },
+  {
+   "say": "So the first month of the year is basically looking back and forward at the same time!",
+   "cap": "So the first month of the year is basically looking back and forward at the *same time*!",
+   "pause": 0.12
+  },
+  {
+   "say": "What's one thing you're leaving behind this year? Follow for a weird fact every day!",
+   "cap": "What's one thing you're leaving behind this year? *Follow* for a weird fact every day!",
+   "pause": 0.12
+  }
+ ]
+}

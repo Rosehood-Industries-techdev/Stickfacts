@@ -50,7 +50,7 @@ function sg(o){ const t=o.t, x=o.x, y=o.y, s=o.s||1, b=Math.sin(t*2.2+x)*4, w=o.
   g+=`<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" stroke="${OL}" stroke-width="28"/><path d="${d}" stroke="#f1f3f5" stroke-width="15"/><path d="M-3 ${neck[1]+10} L-3 ${hip[1]-6}" stroke="#fff" stroke-width="5"/></g>`;
   const hy=-580+b, sq=o.squash||0;
   g+=`<g transform="translate(0 ${hy}) scale(${1+sq} ${1-sq})"><circle r="112" fill="url(#head)" stroke="${OL}" stroke-width="10"/><ellipse cx="-40" cy="-50" rx="28" ry="17" fill="#fff" opacity=".9"/>`;
-  const talk=o.talk&&speaking(t)?Math.abs(Math.sin(t*16)):0, shock=o.face==="shock";
+  const talk=o.talk?talkOpen(t):0   /* mouth follows the real voice loudness (owner 2027-01-01) */, shock=o.face==="shock";
   if(o.who==="narrator"){ g+=`<path d="M-108 -25 Q-105 -135 0 -142 Q105 -135 112 -25Z" fill="url(#cap)" stroke="${OL}" stroke-width="9"/><path d="M90 -30 Q170 -35 195 -8 Q130 2 82 -8Z" fill="#e8590c" stroke="${OL}" stroke-width="8"/><path d="M-68 -95 Q-30 -125 20 -128" stroke="#fff3bf" stroke-width="10" fill="none"/>`;
     const blink=(t%3.1)<.12?.15:1; g+=`<ellipse cx="-30" cy="15" rx="11" ry="${16*blink}" fill="${OL}"/><ellipse cx="30" cy="15" rx="11" ry="${16*blink}" fill="${OL}"/><circle cx="-26" cy="9" r="4" fill="#fff"/><circle cx="34" cy="9" r="4" fill="#fff"/>`;
     g+=talk>.05?`<ellipse cx="0" cy="58" rx="26" ry="${6+talk*16}" fill="#c92a2a" stroke="${OL}" stroke-width="6"/>`:`<path d="M-38 52 Q0 85 40 52" stroke="${OL}" stroke-width="8" fill="none"/>`; }
@@ -136,7 +136,7 @@ function snum(t,i){ const w=T.segs[i].words; for(const x of w){ const b=x[0].toL
 // beat driver: one beat per script line; draw(t,lt) -> {w, top}
 function sbeat(i,draw,o){ o=o||{}; const t0=i?S(i)-.1:0, t1=i+1<T.segs.length?S(i+1)-.1:T.dur; return {i,t0,t1,draw,z:o.z||1.06,dz:o.dz===undefined?.07:o.dz,cy:o.cy||1050,cx:o.cx||540}; }
 const EXTRA2=`<linearGradient id="wallg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4e6"/><stop offset="1" stop-color="#ffd8a8"/></linearGradient><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a35a"/><stop offset="1" stop-color="#b8692a"/></linearGradient><linearGradient id="seag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3bc9db"/><stop offset=".5" stop-color="#1098ad"/><stop offset="1" stop-color="#0b4f6c"/></linearGradient><linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8a1"/><stop offset="1" stop-color="#d9a35b"/></linearGradient><radialGradient id="spaceg" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#3b2a7a"/><stop offset="1" stop-color="#0b0b2a"/></radialGradient><radialGradient id="planetg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffd8a8"/><stop offset=".6" stop-color="#f08c00"/><stop offset="1" stop-color="#a6590f"/></radialGradient><radialGradient id="earthg" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#74c0fc"/><stop offset=".6" stop-color="#1c7ed6"/><stop offset="1" stop-color="#0b3d91"/></radialGradient><linearGradient id="nightg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a4a"/><stop offset="1" stop-color="#364fc7"/></linearGradient><radialGradient id="moonglow"><stop offset="0" stop-color="#fff9db" stop-opacity=".7"/><stop offset="1" stop-color="#fff9db" stop-opacity="0"/></radialGradient><linearGradient id="bldg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4c6ef5"/><stop offset="1" stop-color="#2b3a8a"/></linearGradient><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff922b"/><stop offset=".6" stop-color="#ffd8a8"/></linearGradient><linearGradient id="dry" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c96d"/><stop offset="1" stop-color="#c9922e"/></linearGradient><radialGradient id="canopyg" cx=".4" cy=".2" r=".9"><stop offset="0" stop-color="#b2f2bb"/><stop offset=".5" stop-color="#40c057"/><stop offset="1" stop-color="#2b8a3e"/></radialGradient>`;
-function srun(t,beats,hook,xdefs){ let b=beats[0]; for(const x of beats) if(t>=x.t0) b=x; const lt=t-b.t0, h0=t<.75?1-clamp(t/.75):0;
+function srun(t,beats,hook,xdefs){ let b=beats[0]; for(const x of beats) if(t>=x.t0) b=x; const lt=t-b.t0, h0=(t<.75&&!window.CALM)?1-clamp(t/.75):0;   // window.CALM=true: calm frame 1, no burst/shake (recipe 2027-01-01)
   const k=clamp(lt/(b.t1-b.t0)); let z=(b.z+b.dz*k)*(1+.3*h0*h0); for(const a of starsOf(b.i)){ const d=t-a; if(d>=0&&d<.35) z*=1+.09*Math.sin(Math.PI*d/.35)*(1-d/.35)*2; }
   const pk=b.i?1+.035*(1-ease(prog(t,b.t0,b.t0+.22))):1; z*=pk;
   const d=b.draw(t,lt)||{}, r=h0?5*h0*Math.sin(t*46):0;
@@ -145,7 +145,8 @@ function srun(t,beats,hook,xdefs){ let b=beats[0]; for(const x of beats) if(t>=x
   g+=burst(h0)+(d.top||"")+pill(t)+caps5(t,1720)+progress5(t);
   document.getElementById("s").innerHTML=g; }
 window.HIT0=true;
-// January & Janus — SHADED STYLE (2027-01-01)
+// January & Janus — NEW RECIPE (owner 2027-01-01): calm frame 1, dry voice D (comparison), loop ending.
+window.CALM=true;
 const XD=`<radialGradient id="stone" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#f8f9fa"/><stop offset=".6" stop-color="#ced4da"/><stop offset="1" stop-color="#868e96"/></radialGradient>`;
 function janus(x,y,s,t,o){ o=o||{}; const lk=o.look||0; let g=`<rect x="-150" y="230" width="300" height="200" rx="14" fill="url(#stone)" stroke="${OL}" stroke-width="9"/><rect x="-180" y="410" width="360" height="50" rx="10" fill="url(#stone)" stroke="${OL}" stroke-width="9"/>`;
   g+=`<path d="M-60 140 L-70 240 L70 240 L60 140Z" fill="url(#stone)" stroke="${OL}" stroke-width="8"/><ellipse cx="0" cy="0" rx="200" ry="175" fill="url(#stone)" stroke="${OL}" stroke-width="10"/>`;
@@ -158,13 +159,13 @@ function gate(x,y,s,t,open){ return tr(x,y,s,0,`<rect x="-260" y="-420" width="8
 function cal(x,y,s,lab,col,k){ return pop5(x,y,k,tr(x,y,s,0,`<rect x="-140" y="-150" width="280" height="300" rx="20" fill="#fff" stroke="${OL}" stroke-width="9"/><rect x="-140" y="-150" width="280" height="90" rx="20" fill="${col}" stroke="${OL}" stroke-width="9"/><text y="-88" text-anchor="middle" font-family="Marker" font-size="50" fill="#fff">${lab}</text><text y="90" text-anchor="middle" font-family="Marker" font-size="150" fill="${OL}">1</text>`)); }
 window.render=function(t){
   const beats=[
-  sbeat(0,(t)=>({w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,1000,1.2,t,{look:Math.sin(t*3)>0?1:-1}),top:sov0(t,1500,"TWO FACES!",130,"#ffd43b")}),{z:1.02}),
-  sbeat(1,(t)=>{ const d=WF(1,"doors"); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+gate(540,1350,1,t,clamp((t-d)/1.2))+janus(540,880,.6,t),top:sov(t,1,"roman",560,"ROMAN GOD OF",100,"#fff")+sov(t,1,"beginnings",1500,"BEGINNINGS + DOORS",96,"#ffd43b")}; }),
-  sbeat(2,(t)=>{ const f=WF(2,"forward"); const lk=t<f?-1:1; return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,1000,1.1,t,{look:lk})+big(240,1500,"PAST",76,"#d0bfff",vis(t,WF(2,"past")))+big(830,1500,"FUTURE",76,"#ffd43b",vis(t,f)),top:sov(t,2,"back",560,"BACK + FORWARD",110,"#fff")}; }),
-  sbeat(3,(t)=>{ const m=WF(3,"month"); return {w:room(t)+cal(540,1000,1.2,"JANUARY","#fa5252",vis(t,m))+janus(250,1250,.4,t,{look:Math.sin(t*4)>0?1:-1})+narr(860,t,"point",{s:.85}),top:sov(t,3,"first",560,"THE FIRST MONTH",110,"#fff")+sov(t,3,"same",1500,"BACK + FORWARD AT ONCE",84,"#ffd43b")}; }),
-  sbeat(4,(t)=>({w:meadow(t)+janus(540,820,.35,t,{look:1})+narr(300,t,"point")+scep(780,t,"think"),top:sov(t,4,"leaving",420,"WHAT ARE YOU LEAVING BEHIND?",72,"#ffd43b")+sfollow(t,4)})),
+  sbeat(0,(t)=>({w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(600,1000,1.05,t,{look:Math.sin(t*3)>0?1:-1})+narr(170,t,"point",{s:.7})}),{z:1.0,dz:.05}),
+  sbeat(1,(t)=>{ const d=WF(1,"doors"); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+gate(540,1350,1,t,clamp((t-d)/1.2))+janus(540,880,.6,t)+narr(150,t,"point",{s:.62})+(t<d?scep(900,t,"think",{s:.7}):""),top:sov(t,1,"roman",560,"ROMAN GOD OF DOORS",96,"#fff")}; }),
+  sbeat(2,(t)=>{ const f=WF(2,"forward"); const lk=t<f?-1:1; return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+janus(540,980,1.05,t,{look:lk})+narr(130,t,"point",{s:.55})+big(300,1500,"PAST",76,"#d0bfff",vis(t,WF(2,"past")))+big(850,1500,"FUTURE",76,"#ffd43b",vis(t,WF(2,"future"))),top:sov(t,2,"back",560,"BACK + FORWARD",110,"#fff")}; }),
+  sbeat(3,(t)=>{ const m=WF(3,"first"); return {w:room(t)+cal(560,980,1.2,"JANUARY","#fa5252",vis(t,m))+janus(860,1330,.35,t,{look:Math.sin(t*4)>0?1:-1})+narr(170,t,"point",{s:.7}),top:sov(t,3,"first",560,"THE FIRST MONTH",110,"#fff")}; }),
+  sbeat(4,(t)=>{ const k=ease(prog(t,WF(4,"god")-.3,WF(4,"faces")+.3)); return {w:SA.sky+sun(t)+clouds(t)+SA.hills+SA.ground+cal(560,1000,lerp(1,0.01,k),"JANUARY","#fa5252",1-k)+janus(600,1000,lerp(.3,1.05,k),t,{look:Math.sin(t*3)>0?1:-1})+narr(170,t,"point",{s:.7})}; }),
   ];
-  srun(t,beats,["JANUARY IS NAMED","AFTER TWO FACES","#ffd43b"],XD);
+  srun(t,beats,["JANUARY IS NAMED AFTER","A GOD WITH 2 FACES?!","#ffd43b"],XD);
 };
 document.fonts.ready.then(()=>render(0));
 </script>
