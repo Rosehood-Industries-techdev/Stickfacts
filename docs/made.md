@@ -52,3 +52,5 @@
 | 2027-01-01 | 2027-01-01-pm-janus (history, shaded) | January named after Janus, Roman two-faced god of beginnings and doorways |
 
 Note 2026-12-27: all Shorts from 27 Dec mid through 1 Jan were remade in the shaded style (docs/shaded-style-rulebook.md); the old v6 scenes are kept as body_v6.js in each folder.
+
+- 2027-01-01: NEW RECIPE remakes: am = Venus (a day outlasts its year, old voice; replaced the hummingbird, which is in posts/hold/ for a remake), mid = 50/30/20 (old voice), pm = Janus (dry voice D).

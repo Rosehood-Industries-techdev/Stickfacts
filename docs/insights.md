@@ -91,3 +91,9 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 ## 2027-01-01 FAST FIX (owner: "we need to improve and fast")
 - Voice starts at 0.05 s instead of 0.3 s (tools/voice.py); today's 50/30/20 and Janus were rebuilt with it.
 - New Shorts from 2 Jan: 8-word hook as line 1, 18-25 s, 4-5 lines, topics weighted to YT winners (see daily-run.md FAST FIX). Judge by 5 Jan on YT views at 24 h vs the 24 Dec - 1 Jan median (~35).
+
+## 2027-01-01 NEW RECIPE (owner: "yes start from today")
+- Studio (data to 30 Dec): Shorts feed still 95% of views, no notices. Retention (stayed to watch) 45-54% on 21-22 Dec winners, 29-33% on 23 Dec, 21-40% on 24 Dec (old formula, few views), 3-20% from 25 Dec (voice D + hype opener + 40-50 s animal test + later the shaded look). Views/day: about 1,830 (20-23 Dec) -> about 126 (24-30 Dec).
+- Owls (52%) vs Crows (4.7%): calm clear frame 1 with a question title vs a busy burst frame with a statement; 4-word first line vs 12 words + list; old voice vs hype voice D; 20 s vs 39 s.
+- A YouTube research pass on 5 large channels (by a Claude chat in the owner's Chrome) agreed: frame 1 + first second decide; faster cutting doesn't.
+- From 1 Jan: recipe in daily-run.md section 3. Today's 3 Shorts remade with it (Venus 05:35, 50/30/20 11:05 in the old voice; Janus 16:35 in a dry voice D). Judge stayed-to-watch by 4-5 Jan against the channel's 39.5% average.
