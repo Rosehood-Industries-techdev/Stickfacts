@@ -1,0 +1,13 @@
+{
+ "cb": "turbo",
+ "mood": "mystery",
+ "seed": 7,
+ "music_vol": 0.1,
+ "lines": [
+  {"say": "A day on Venus lasts longer than its whole year.", "cap": "A day on Venus lasts longer than its whole *year*."},
+  {"say": "Sounds impossible, right? One spin of Venus takes 243 Earth days.", "cap": "Sounds impossible, right? One spin of Venus takes *243* Earth days."},
+  {"say": "But one trip around the Sun? Only 225.", "cap": "But one trip around the Sun? Only *225*."},
+  {"say": "And it gets weirder... [chuckle] it spins backwards, so the Sun rises in the west.", "cap": "And it gets weirder... it spins *backwards*, so the Sun rises in the *west*."},
+  {"say": "So Venus finishes a whole year... before it finishes a single day.", "cap": "So Venus finishes a whole *year*... before it finishes a single *day*."}
+ ]
+}
