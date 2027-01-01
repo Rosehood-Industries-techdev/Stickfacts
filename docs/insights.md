@@ -80,3 +80,10 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - Judge on 2 Jan with YT views at 24 h and 48 h (+ owner's Studio "stayed to watch"). Keep the slots if clearly up (e.g. median > 150); otherwise the stall isn't timing, and the next test is the opener.
 - Caveat: few Shorts a day, so results are noisy; a single viral Short can skew it.
 - Note 2026-12-30: 29 Dec crows (04:00) and burns (09:30) still went out at the OLD times, because the running poster job had read posts/ before the time change and only re-reads after its wait. Bananas (14:35) and everything from 30 Dec use the test slots. Leave crows/burns out of the time-test comparison. Lesson: a time change only takes effect for posts after the poster's current wait; to change an imminent post time, also restart the poster run.
+
+## 2027-01-01 LENGTH TEST verdict: REVERT to 20-35 s
+- Long (40-50 s) weird-animal Shorts, YT views at 2-6 days: platypus 64, vampire squid 21, Greenland shark 41, mantis 86, crows 42, axolotl 32 (median ~41). Tardigrade 5 at 17 h, too early.
+- Short (20-35 s) Shorts on the same days: 34, 34, 54, 44, 89, 4, 11, 55, 39, 68, 13, 17 (median ~37).
+- Likes: 0-2 per Short for both, too few to compare. TikTok: long 340-400, short 250-425, about the same.
+- Not "clearly better", so per the rule: revert. All Shorts 20-35 s from 2 Jan (the 1 Jan hummingbird is already 28.5 s).
+- Time test (03:35/09:05/14:35 from 29 Dec pm): 30 Dec 32/13/17 and 31 Dec 5/8/7 so far, no lift yet. Final call on 2 Jan.
