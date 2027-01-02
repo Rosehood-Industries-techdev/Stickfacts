@@ -1,0 +1,13 @@
+{
+ "cb": "turbo",
+ "mood": "upbeat",
+ "seed": 9,
+ "music_vol": 0.1,
+ "lines": [
+  {"say": "Building a habit doesn't take 21 days. It takes about 66.", "cap": "Building a habit doesn't take *21* days. It takes about *66*."},
+  {"say": "Sounds too long, right? Researchers in London followed 96 people building new habits.", "cap": "Sounds too long, right? Researchers in London followed *96* people building new habits."},
+  {"say": "On average, it took 66 days before the habit felt automatic.", "cap": "On average, it took *66* days before the habit felt *automatic*."},
+  {"say": "Some needed up to 254 days... but missing a single day didn't ruin it.", "cap": "Some needed up to *254* days... but missing a single day didn't *ruin* it."},
+  {"say": "So if day 21 feels hard, you're not failing. You're just on day 21 of 66.", "cap": "So if day *21* feels hard, you're not failing. You're just on day 21 of *66*."}
+ ]
+}
