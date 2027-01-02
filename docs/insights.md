@@ -97,3 +97,7 @@ Owner-reported numbers until the stats connection is set up. Newest first.
 - Owls (52%) vs Crows (4.7%): calm clear frame 1 with a question title vs a busy burst frame with a statement; 4-word first line vs 12 words + list; old voice vs hype voice D; 20 s vs 39 s.
 - A YouTube research pass on 5 large channels (by a Claude chat in the owner's Chrome) agreed: frame 1 + first second decide; faster cutting doesn't.
 - From 1 Jan: recipe in daily-run.md section 3. Today's 3 Shorts remade with it (Venus 05:35, 50/30/20 11:05 in the old voice; Janus 16:35 in a dry voice D). Judge stayed-to-watch by 4-5 Jan against the channel's 39.5% average.
+
+## 2027-01-02 TIME TEST verdict: time slot is NOT the cause
+- 30 Dec - 1 Jan at the 21-23 Dec slots (03:35 / 09:05 / 14:35 UTC), YouTube views at the 1 Jan 20:08 stats update: 40, 15, 25 / 6, 15, 8 / 8, 7, 42 (median 15). 24-29 Dec at the later slots: 11-89 (median about 40). No lift, so the slot didn't cause the 24 Dec drop; Studio's retention collapse from 25 Dec (see NEW RECIPE) explains it.
+- Decision: keep 03:35 / 09:05 / 14:35 UTC (inside the owner's windows, 5.5 h apart, minutes :35/:05). Don't change times again; judge the NEW RECIPE instead.

@@ -54,3 +54,4 @@
 Note 2026-12-27: all Shorts from 27 Dec mid through 1 Jan were remade in the shaded style (docs/shaded-style-rulebook.md); the old v6 scenes are kept as body_v6.js in each folder.
 
 - 2027-01-01: NEW RECIPE remakes: am = Venus (a day outlasts its year, old voice; replaced the hummingbird, which is in posts/hold/ for a remake), mid = 50/30/20 (old voice), pm = Janus (dry voice D).
+- 2027-01-02 (Sat): am = Weird Animal Fact #9 pistol shrimp (old voice), mid = habits take 66 days (old voice), pm = planets fit between Earth and Moon (dry voice D); long = 25 MORE Weird Animal Facts (old voice).

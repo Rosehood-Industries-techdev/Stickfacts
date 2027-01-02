@@ -107,3 +107,9 @@ From Friday 25 Dec, at least one of the 2 daily "wow" Shorts is a weird animal f
 
 ## Parked (made-ahead batch 25 Dec)
 - Honey never goes off (ancient Egyptian tomb honey, low water + acidic, bees fan it dry; crystallised honey is fine). Script was written, not made.
+
+## Made 2 Jan 2027 (NEW RECIPE)
+- ~~Pistol shrimp bubble ~4,700°C, near the Sun's surface~~ (Weird Animal Fact #9; next is #10)
+- ~~Habits take ~66 days, not 21 (Lally et al. 2009, UCL)~~
+- ~~Every other planet fits between Earth and the Moon (average distance)~~
+- Idea from a viewer comment (Instagram, 50/30/20 Short): "What if my bills are 95%?" -> a useful Short on what to do when bills eat almost all your pay (general tips only, not personal advice).
