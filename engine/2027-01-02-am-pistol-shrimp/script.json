@@ -1,0 +1,28 @@
+{
+ "cb": "turbo",
+ "mood": "mystery",
+ "seed": 5,
+ "music_vol": 0.1,
+ "lines": [
+  {
+   "say": "This tiny shrimp makes a bubble almost as hot as the Sun.",
+   "cap": "This tiny shrimp makes a bubble almost as hot as the *Sun*."
+  },
+  {
+   "say": "Sounds impossible, right? It snaps its giant claw so fast, it fires out a bubble.",
+   "cap": "Sounds impossible, right? It *snaps* its giant claw so fast, it fires out a *bubble*."
+  },
+  {
+   "say": "When that bubble collapses, it hits about 4,700 degrees Celsius.",
+   "cap": "When that bubble collapses, it hits about *4,700* degrees Celsius."
+  },
+  {
+   "say": "The surface of the Sun is about 5,500. And the shock wave is strong enough to stun a fish.",
+   "cap": "The surface of the Sun is about *5,500*. And the shock wave is strong enough to *stun* a fish."
+  },
+  {
+   "say": "All from one little shrimp... with a bubble almost as hot as the Sun.",
+   "cap": "All from one little shrimp... with a bubble almost as hot as the *Sun*."
+  }
+ ]
+}
