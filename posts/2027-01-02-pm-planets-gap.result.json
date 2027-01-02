@@ -1,0 +1,21 @@
+{
+ "youtube": {
+  "ok": true,
+  "at": "2027-01-02T14:35:21.418873+00:00",
+  "id": "ooMwANakTSw",
+  "url": "https://youtube.com/shorts/ooMwANakTSw",
+  "privacy": "public"
+ },
+ "instagram": {
+  "ok": true,
+  "at": "2027-01-02T14:35:21.418873+00:00",
+  "id": "18027371186959673"
+ },
+ "tiktok": {
+  "ok": true,
+  "at": "2027-01-02T14:35:21.418873+00:00",
+  "mode": "inbox_draft",
+  "publish_id": "v_inbox_file~v2.7726218946973534216",
+  "note": "Open TikTok inbox notification to finish posting; paste the caption from posts/*.json"
+ }
+}
