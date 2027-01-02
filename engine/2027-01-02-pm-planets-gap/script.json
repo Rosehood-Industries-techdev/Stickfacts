@@ -1,0 +1,30 @@
+{
+ "cb": "std",
+ "exaggeration": 0.45,
+ "cfg": 0.5,
+ "mood": "mystery",
+ "seed": 4,
+ "music_vol": 0.1,
+ "lines": [
+  {
+   "say": "Every other planet could fit between Earth and the Moon.",
+   "cap": "Every other planet could fit between Earth and the *Moon*."
+  },
+  {
+   "say": "Sounds impossible, right? The Moon is about 384,000 kilometres away.",
+   "cap": "Sounds impossible, right? The Moon is about *384,000* kilometres away."
+  },
+  {
+   "say": "Line up all seven planets, and together they're about 380,000 wide.",
+   "cap": "Line up all *seven* planets, and together they're about *380,000* wide."
+  },
+  {
+   "say": "That's a few thousand to spare. And Jupiter fills over a third of it.",
+   "cap": "That's a few thousand to *spare*. And *Jupiter* fills over a third of it."
+  },
+  {
+   "say": "So on an average night, every other planet could squeeze in... between us and the Moon.",
+   "cap": "So on an average night, every other planet could *squeeze* in... between us and the *Moon*."
+  }
+ ]
+}
